@@ -1,5 +1,13 @@
 {
   "awaiting-review-row-17": {
+    "tabs": [
+      { "id": "overview", "label": "Overview", "ref": "personal" },
+      { "id": "uae-kw", "label": "UAE keywords", "ref": "seed-row17-uae-kw" },
+      { "id": "global-kw", "label": "Global keywords", "ref": "seed-row17-global-kw" },
+      { "id": "uae-comp", "label": "UAE competitors", "ref": "seed-row17-uae-comp" },
+      { "id": "global-comp", "label": "Global competitors", "ref": "seed-row17-global-comp" },
+      { "id": "manual", "label": "My manual search", "ref": null }
+    ],
     "reviewStatus": "in-progress",
     "personalNote": "<p><strong>Intent for Mala (yacht rental Dubai):</strong> Curious users are not only asking for a dictionary definition — in the UAE they want to know what they are <em>actually booking</em> when a site says yacht vs boat, and whether &ldquo;boat rental Dubai&rdquo; means something cheaper or a different product.</p><p><strong>Article priority:</strong> Lead with <em>Yacht vs boat rental in Dubai</em> (crew, privacy, size, AED expectations), then global definitions. Bridge to money pages: yacht rental Dubai, occasion pages (party, birthday), Row 41 choose experience, Rows 18–19 ship/sailboat.</p><p><em>Seed notes auto-loaded — edit freely; saved in your browser.</em></p>",
     "entries": [

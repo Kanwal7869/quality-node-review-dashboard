@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quality Node — Manual Review Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">QN</span>
+        <div>
+          <h1>Quality Node Review</h1>
+          <p class="subtitle">34 Google Docs · manual review &amp; competitor research</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="btn-export" class="btn btn-ghost" title="Download your notes as JSON">Export notes</button>
+        <label class="btn btn-ghost btn-file">
+          Import notes
+          <input type="file" id="btn-import" accept="application/json" hidden />
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="search-wrap">
+      <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="search" id="search" placeholder="Search by title or row…" autocomplete="off" />
+    </div>
+    <div class="filters" role="group" aria-label="Filter by section">
+      <button type="button" class="filter-chip is-active" data-filter="all">All (34)</button>
+      <button type="button" class="filter-chip" data-filter="awaiting-review">Awaiting review (28)</button>
+      <button type="button" class="filter-chip" data-filter="earlier-drafts">Earlier drafts (6)</button>
+      <button type="button" class="filter-chip" data-filter="has-notes">With notes</button>
+      <button type="button" class="filter-chip" data-filter="no-notes">No notes yet</button>
+    </div>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </div>
+
+  <main id="app" class="main"></main>
+
+  <footer class="site-footer">
+    <p>Notes are saved in this browser (<code>localStorage</code>). Use <strong>Export notes</strong> to back up or move devices.</p>
+  </footer>
+
+  <template id="doc-card-template">
+    <article class="doc-card" data-doc-id="">
+      <header class="doc-card-header">
+        <div class="doc-meta">
+          <span class="row-badge"></span>
+          <span class="section-tag"></span>
+          <span class="review-status"></span>
+        </div>
+        <h2 class="doc-title">
+          <a href="" target="_blank" rel="noopener noreferrer"></a>
+        </h2>
+        <div class="doc-quick">
+          <label class="field-inline">
+            <span>Review status</span>
+            <select class="review-select" data-field="reviewStatus">
+              <option value="pending">Pending review</option>
+              <option value="in-progress">In progress</option>
+              <option value="research-done">Research done</option>
+              <option value="ready-staging">Ready for staging</option>
+            </select>
+          </label>
+        </div>
+      </header>
+
+      <section class="personal-notes">
+        <label class="field-label personal-label">Personal summary note</label>
+        <textarea class="personal-note" rows="3" placeholder="Quick personal notes for this doc (review decisions, gaps, etc.)"></textarea>
+      </section>
+
+      <section class="research-block">
+        <div class="research-header">
+          <h3>Your research entries</h3>
+          <button type="button" class="btn btn-add" title="Add research entry" aria-label="Add research entry">
+            <span class="plus" aria-hidden="true">+</span> Add research
+          </button>
+        </div>
+        <div class="research-list"></div>
+        <p class="research-empty">No research yet. Click <strong>+ Add research</strong> for competitor notes, long-form research, or doc-type tags.</p>
+      </section>
+    </article>
+  </template>
+
+  <template id="research-entry-template">
+    <div class="research-entry">
+      <div class="research-entry-toolbar">
+        <select class="entry-type" aria-label="Entry type">
+          <option value="personal">Personal note</option>
+          <option value="competitor">Competitor research</option>
+          <option value="long-research">Long research notes</option>
+          <option value="doc-type">Doc type / classification</option>
+          <option value="sources">Sources &amp; links</option>
+        </select>
+        <input type="text" class="entry-title" placeholder="Optional title" />
+        <button type="button" class="btn-icon btn-delete" title="Remove entry" aria-label="Remove entry">×</button>
+      </div>
+      <textarea class="entry-body" rows="4" placeholder="Your research content…"></textarea>
+    </div>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

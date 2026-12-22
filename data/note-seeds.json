@@ -1,12 +1,36 @@
 {
   "awaiting-review-row-17": {
     "tabs": [
-      { "id": "overview", "label": "Overview", "ref": "personal" },
-      { "id": "uae-kw", "label": "UAE keywords", "ref": "seed-row17-uae-kw" },
-      { "id": "global-kw", "label": "Global keywords", "ref": "seed-row17-global-kw" },
-      { "id": "uae-comp", "label": "UAE competitors", "ref": "seed-row17-uae-comp" },
-      { "id": "global-comp", "label": "Global competitors", "ref": "seed-row17-global-comp" },
-      { "id": "manual", "label": "My manual search", "ref": null }
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row17-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row17-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row17-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row17-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
     ],
     "reviewStatus": "in-progress",
     "personalNote": "<p><strong>Intent for Mala (yacht rental Dubai):</strong> Curious users are not only asking for a dictionary definition — in the UAE they want to know what they are <em>actually booking</em> when a site says yacht vs boat, and whether &ldquo;boat rental Dubai&rdquo; means something cheaper or a different product.</p><p><strong>Article priority:</strong> Lead with <em>Yacht vs boat rental in Dubai</em> (crew, privacy, size, AED expectations), then global definitions. Bridge to money pages: yacht rental Dubai, occasion pages (party, birthday), Row 41 choose experience, Rows 18–19 ship/sailboat.</p><p><em>Seed notes auto-loaded — edit freely; saved in your browser.</em></p>",
@@ -34,6 +58,2052 @@
         "type": "competitor",
         "title": "Global reference — definition articles",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/yachts-vs-boats-whats-the-difference/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a></li><li><a href=\"https://www.boatsetter.com/boating-resources/yacht-vs-boat\" target=\"_blank\" rel=\"noopener\">Boatsetter</a></li><li><a href=\"https://www.yachtbuyer.com/en/advice/whats-the-difference-between-a-yacht-and-boat\" target=\"_blank\" rel=\"noopener\">YachtBuyer</a></li><li><a href=\"https://www.boats.com/on-the-water/when-is-a-boat-also-a-yacht/\" target=\"_blank\" rel=\"noopener\">boats.com</a></li><li><a href=\"https://1yacht.org/guides/yacht-vs-boat/\" target=\"_blank\" rel=\"noopener\">1Yacht.org</a> — regulatory detail</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-18": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row18-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row18-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row18-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row18-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 18 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Purpose-driven comparison (pleasure vs commerce), not size alone. Tie to Rows 17 &amp; 19.</p>",
+    "entries": [
+      {
+        "id": "seed-row18-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>difference between yacht and ship</li><li>yacht vs ship dubai</li><li>is a yacht a ship</li><li>when does a boat become a ship</li><li>superyacht vs ship</li><li>yacht vs cruise ship</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row18-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht vs boat vs ship</li><li>what is the difference between a yacht and a ship</li><li>can a yacht be called a ship</li><li>ship vs boat vs yacht size</li><li>purpose of a ship vs yacht</li></ul>"
+      },
+      {
+        "id": "seed-row18-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row18-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://krmyacht.com/blog/yacht-vs-boat-vs-ship/\" target=\"_blank\" rel=\"noopener\">KRM Yacht</a> — Purpose vs size (2025)</li><li><a href=\"https://sailstarter.com/blog/sailboat-vs-yacht-vs-ship/\" target=\"_blank\" rel=\"noopener\">SailStarter</a> — No universal size threshold</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-19": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row19-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row19-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row19-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row19-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 19 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Motor vs sail confusion for Dubai renters (most charters are motor).</p>",
+    "entries": [
+      {
+        "id": "seed-row19-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>sailing yacht vs motor yacht dubai</li><li>yacht vs sailboat</li><li>can a sailboat be a yacht</li><li>sailboat rental dubai</li><li>yacht charter dubai sail or motor</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row19-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>difference between yacht and sailboat</li><li>sailing yacht vs yacht</li><li>is every sailboat a yacht</li><li>motor yacht vs sailing yacht charter</li></ul>"
+      },
+      {
+        "id": "seed-row19-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row19-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.boatsetter.com/boating-resources/yacht-vs-boat\" target=\"_blank\" rel=\"noopener\">Boatsetter</a> — Yacht vs boat baseline</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-20": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row20-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row20-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row20-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row20-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 20 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> B2B/education — brokers vs operators; Dubai renters rarely need a broker for day charter but search the term.</p>",
+    "entries": [
+      {
+        "id": "seed-row20-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht charter broker dubai</li><li>yacht broker dubai</li><li>yacht charter agent uae</li><li>what does a yacht broker do</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row20-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>what is a yacht charter broker</li><li>yacht broker vs charter company</li><li>yacht charter broker commission</li><li>central agent yacht charter</li><li>yacht broker MLS charter index</li></ul>"
+      },
+      {
+        "id": "seed-row20-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row20-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachting-pages.com/articles/what-are-keywords-and-why-are-they-important.html\" target=\"_blank\" rel=\"noopener\">Yachting Pages</a> — Marine SEO / keywords</li><li><a href=\"https://www.johnbelesis.com/post/seo-for-yachts\" target=\"_blank\" rel=\"noopener\">John Belesis</a> — Broker keyword types</li><li><a href=\"https://agent.charterindex.com/charter-broker-mls-service/\" target=\"_blank\" rel=\"noopener\">Charter Index MLS</a> — Broker tooling</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-21": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row21-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row21-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row21-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row21-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 21 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Map “crewed luxury” to Dubai private charter (captain/crew included).</p>",
+    "entries": [
+      {
+        "id": "seed-row21-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>crewed yacht charter dubai</li><li>luxury yacht charter dubai</li><li>private crewed yacht dubai</li><li>full crew yacht rental dubai</li><li>yacht with captain dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row21-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>what is a crewed luxury yacht charter</li><li>crewed vs bareboat charter</li><li>luxury yacht charter explained</li><li>what is included crewed charter</li></ul>"
+      },
+      {
+        "id": "seed-row21-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row21-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-22": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row22-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row22-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row22-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row22-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 22 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Expedition niche — differentiate from Dubai party/day charter; link to long-range brands if relevant.</p>",
+    "entries": [
+      {
+        "id": "seed-row22-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>expedition yacht charter</li><li>explorer yacht dubai</li><li>expedition yacht vs motor yacht</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row22-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>what is an expedition yacht</li><li>explorer yacht definition</li><li>expedition yacht vs superyacht</li><li>ice class expedition yacht</li></ul>"
+      },
+      {
+        "id": "seed-row22-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li></ul>"
+      },
+      {
+        "id": "seed-row22-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.boatinternational.com/\" target=\"_blank\" rel=\"noopener\">Boat International</a> — Explorer yacht coverage</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-23": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row23-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row23-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row23-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row23-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 23 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Tender = support craft; Dubai guests may see jet ski/tender on charter listings.</p>",
+    "entries": [
+      {
+        "id": "seed-row23-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht tender dubai</li><li>what is a yacht tender used for</li><li>tender boat yacht charter</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row23-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>what is a yacht tender</li><li>yacht tender vs dinghy</li><li>tender garage yacht</li></ul>"
+      },
+      {
+        "id": "seed-row23-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li></ul>"
+      },
+      {
+        "id": "seed-row23-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-25": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row25-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row25-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row25-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row25-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 25 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Glossary hub — anchor internal links from all terminology docs.</p>",
+    "entries": [
+      {
+        "id": "seed-row25-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht terminology charter glossary</li><li>yacht charter terms meaning</li><li>bareboat vs crewed dubai</li><li>yacht charter abbreviations</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row25-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht charter glossary</li><li>yachting terms explained</li><li>charter party yacht meaning</li><li>APA yacht charter</li></ul>"
+      },
+      {
+        "id": "seed-row25-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row25-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Glossary-style articles</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-26": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row26-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row26-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row26-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row26-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 26 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Types of charter — day vs term; Dubai = mostly day/hourly private.</p>",
+    "entries": [
+      {
+        "id": "seed-row26-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>types of yacht charter dubai</li><li>day charter vs weekly charter</li><li>private yacht charter dubai types</li><li>corporate yacht charter dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row26-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>types of yacht charters explained</li><li>bareboat charter</li><li>crewed charter</li><li>cabin charter vs private charter</li></ul>"
+      },
+      {
+        "id": "seed-row26-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row26-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-31": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row31-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row31-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row31-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row31-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 31 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Lifestyle/occasion — modest Dubai-appropriate dress; link Row 34–35.</p>",
+    "entries": [
+      {
+        "id": "seed-row31-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>what to wear on a yacht dubai women</li><li>yacht outfit dubai party</li><li>yacht dress code dubai marina</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row31-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht outfit ideas for women</li><li>what to wear on a yacht party</li><li>yacht fashion dress code</li></ul>"
+      },
+      {
+        "id": "seed-row31-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row31-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-32": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row32-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row32-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row32-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row32-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 32 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Men’s dress — breathable fabrics, soft soles; Dubai heat.</p>",
+    "entries": [
+      {
+        "id": "seed-row32-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>what to wear on a yacht dubai men</li><li>yacht party outfit men dubai</li><li>yacht dress code men</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row32-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht outfit ideas for men</li><li>what to wear on a boat men</li><li>yacht party attire men</li></ul>"
+      },
+      {
+        "id": "seed-row32-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row32-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-33": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row33-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row33-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row33-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row33-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 33 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Etiquette explainer — teak/deck protection; UAE operators often barefoot-on-deck.</p>",
+    "entries": [
+      {
+        "id": "seed-row33-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>why remove shoes on yacht</li><li>barefoot on yacht dubai</li><li>yacht etiquette shoes deck</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row33-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>why do people take shoes off on a yacht</li><li>yacht shoe rules</li><li>no shoes on boat deck</li></ul>"
+      },
+      {
+        "id": "seed-row33-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row33-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-34": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row34-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row34-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row34-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row34-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 34 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> High-intent Dubai practical guide — ID, sun, soft bag; strong local SERP competition.</p>",
+    "entries": [
+      {
+        "id": "seed-row34-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>what to bring on a yacht trip dubai</li><li>what to bring yacht charter dubai checklist</li><li>what to wear yacht dubai packing list</li><li>emirates id yacht charter</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row34-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>what to bring on a yacht trip</li><li>yacht charter packing list</li><li>what not to bring on a yacht</li></ul>"
+      },
+      {
+        "id": "seed-row34-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://dubaiyachtbooking.com/blog/best-things-to-bring-on-a-yacht-charter-in-dubai\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing list 2026</li><li><a href=\"https://odyssia.ae/guides/what-to-bring-on-a-yacht-charter-in-dubai\" target=\"_blank\" rel=\"noopener\">Odyssia</a> — ID + essentials</li><li><a href=\"https://rentyachtsdubai.ae/blog/what-to-bring-yacht-charter-dubai-checklist\" target=\"_blank\" rel=\"noopener\">Rent Yachts Dubai</a> — Included vs bring</li><li><a href=\"https://marsafleet.com/blog/what-to-bring-on-a-yacht-in-dubai\" target=\"_blank\" rel=\"noopener\">Marsa Fleet</a> — Wear + bring</li></ul>"
+      },
+      {
+        "id": "seed-row34-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-35": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row35-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row35-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row35-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row35-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 35 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Pre-boarding guest guide — safety briefing, crew respect, alcohol rules (Mala policy).</p>",
+    "entries": [
+      {
+        "id": "seed-row35-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht etiquette dubai</li><li>yacht guest etiquette before boarding</li><li>yacht rules for guests dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row35-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht etiquette what guests should know</li><li>yacht boarding etiquette</li><li>yacht charter guest rules</li></ul>"
+      },
+      {
+        "id": "seed-row35-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row35-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-37": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row37-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row37-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row37-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row37-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 37 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Commercial-adjacent why-rent — bridge to yacht rental dubai money page.</p>",
+    "entries": [
+      {
+        "id": "seed-row37-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>why rent a yacht in dubai</li><li>benefits of yacht rental dubai</li><li>yacht experience dubai</li><li>private yacht dubai advantages</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row37-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>why charter a yacht</li><li>benefits of yacht vacation</li></ul>"
+      },
+      {
+        "id": "seed-row37-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row37-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-38": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row38-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row38-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row38-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row38-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 38 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Party occasion — overlaps yacht party dubai (~2,400/mo UAE).</p>",
+    "entries": [
+      {
+        "id": "seed-row38-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht party dubai</li><li>luxury yacht party dubai</li><li>birthday yacht party dubai</li><li>why yacht for party dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row38-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>luxury yacht party ideas</li><li>yacht party vs venue</li></ul>"
+      },
+      {
+        "id": "seed-row38-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row38-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-39": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row39-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row39-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row39-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row39-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 39 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Activities upsell — jet ski, BBQ, swim stops, skyline routes.</p>",
+    "entries": [
+      {
+        "id": "seed-row39-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht activities dubai</li><li>things to do on a yacht dubai</li><li>water sports yacht dubai</li><li>yacht BBQ dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row39-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>activities on a yacht charter</li><li>yacht water toys</li></ul>"
+      },
+      {
+        "id": "seed-row39-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row39-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-40": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row40-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row40-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row40-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row40-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 40 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Party décor — balloons rules, deck safety, operator policies.</p>",
+    "entries": [
+      {
+        "id": "seed-row40-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>decorate yacht party dubai</li><li>yacht party decoration dubai</li><li>yacht birthday decoration dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row40-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>how to decorate a yacht for a party</li><li>yacht party decorations ideas</li></ul>"
+      },
+      {
+        "id": "seed-row40-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row40-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-41": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row41-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row41-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row41-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row41-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 41 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Choice guide — fleet size, hours, occasion; hub for conversions.</p>",
+    "entries": [
+      {
+        "id": "seed-row41-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>how to choose yacht dubai</li><li>best yacht experience dubai</li><li>which yacht to rent dubai</li><li>yacht size for group dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row41-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>how to choose a yacht charter</li><li>choosing the right yacht size</li></ul>"
+      },
+      {
+        "id": "seed-row41-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row41-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-42": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row42-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row42-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row42-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row42-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 42 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Dining/catering on charter — chef, BBQ, halal, BYO food rules.</p>",
+    "entries": [
+      {
+        "id": "seed-row42-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht dining dubai</li><li>yacht catering dubai</li><li>BBQ yacht dubai</li><li>yacht dinner cruise dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row42-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht charter dining options</li><li>yacht catering menu charter</li></ul>"
+      },
+      {
+        "id": "seed-row42-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row42-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-43": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row43-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row43-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row43-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row43-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 43 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Photoshoot — skyline, Golden Hour, permits if commercial shoot.</p>",
+    "entries": [
+      {
+        "id": "seed-row43-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht photoshoot dubai</li><li>yacht photography dubai marina</li><li>instagram yacht dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row43-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht photoshoot ideas</li><li>yacht charter for photo shoot</li></ul>"
+      },
+      {
+        "id": "seed-row43-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row43-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-45": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row45-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row45-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row45-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row45-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 45 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Safety trust page — DMCA / operator compliance; mandatory briefing.</p>",
+    "entries": [
+      {
+        "id": "seed-row45-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht safety dubai</li><li>yacht charter safety dubai</li><li>life jacket yacht dubai rules</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row45-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht safety guide charter guests</li><li>yacht passenger safety</li></ul>"
+      },
+      {
+        "id": "seed-row45-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row45-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-46": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row46-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row46-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row46-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row46-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 46 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Abu Dhabi variant of Row 45 — Yas, Corniche routes.</p>",
+    "entries": [
+      {
+        "id": "seed-row46-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht safety abu dhabi</li><li>yacht charter abu dhabi safety</li><li>boat safety abu dhabi</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row46-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht safety guide</li><li>passenger safety briefing yacht</li></ul>"
+      },
+      {
+        "id": "seed-row46-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.miral.ae/\" target=\"_blank\" rel=\"noopener\">Miral / Yas</a> — Abu Dhabi leisure context</li><li><a href=\"https://www.visitabudhabi.ae/\" target=\"_blank\" rel=\"noopener\">Visit Abu Dhabi</a> — Official tourism</li><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li></ul>"
+      },
+      {
+        "id": "seed-row46-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-47": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row47-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row47-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row47-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row47-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 47 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Equipment list — life rafts, EPIRB, fire fighting; trust/E-E-A-T.</p>",
+    "entries": [
+      {
+        "id": "seed-row47-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht safety equipment dubai</li><li>life jackets yacht charter uae</li><li>yacht emergency equipment list</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row47-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht safety equipment list</li><li>SOLAS yacht safety gear</li><li>yacht liferaft requirements</li></ul>"
+      },
+      {
+        "id": "seed-row47-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row47-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-48": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row48-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row48-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row48-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row48-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 48 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Briefing script topics — muster, swim policy, man overboard.</p>",
+    "entries": [
+      {
+        "id": "seed-row48-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht safety briefing dubai</li><li>passenger safety instructions yacht</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row48-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht safety briefing checklist</li><li>what is covered in yacht safety briefing</li></ul>"
+      },
+      {
+        "id": "seed-row48-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row48-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-49": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row49-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row49-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row49-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row49-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 49 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Dubai maritime rules — DMCA, speed zones, alcohol, swim zones.</p>",
+    "entries": [
+      {
+        "id": "seed-row49-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>dubai maritime rules yacht</li><li>yacht rules dubai marina</li><li>DMCA yacht regulations</li><li>swimming rules yacht dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row49-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>maritime rules recreational boat</li><li>yacht operator passenger rules</li></ul>"
+      },
+      {
+        "id": "seed-row49-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row49-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.dcaa.gov.ae/\" target=\"_blank\" rel=\"noopener\">DCAA</a> — Verify current aviation/marine adjacent regs</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-50": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row50-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row50-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row50-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row50-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 50 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Abu Dhabi maritime — AD Maritime / local operator rules.</p>",
+    "entries": [
+      {
+        "id": "seed-row50-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>abu dhabi maritime rules yacht</li><li>yacht regulations abu dhabi</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row50-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>maritime rules passengers yacht</li></ul>"
+      },
+      {
+        "id": "seed-row50-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.miral.ae/\" target=\"_blank\" rel=\"noopener\">Miral / Yas</a> — Abu Dhabi leisure context</li><li><a href=\"https://www.visitabudhabi.ae/\" target=\"_blank\" rel=\"noopener\">Visit Abu Dhabi</a> — Official tourism</li></ul>"
+      },
+      {
+        "id": "seed-row50-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "awaiting-review-row-51": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row51-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row51-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row51-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row51-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 51 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Jet ski, donut, swim — captain permission, weather.</p>",
+    "entries": [
+      {
+        "id": "seed-row51-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>water sports yacht dubai safety</li><li>jet ski yacht charter dubai rules</li><li>snorkeling yacht dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row51-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>water sports safety yacht charter</li><li>jet ski from yacht safety</li></ul>"
+      },
+      {
+        "id": "seed-row51-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row51-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "earlier-drafts-row-4": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row4-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row4-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row4-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row4-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 4 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Commercial — <strong>2h minimum</strong> is market norm; Fri–Sun sunset often 3h (sourced operator pages).</p>",
+    "entries": [
+      {
+        "id": "seed-row4-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>minimum yacht rental duration dubai</li><li>minimum hours yacht charter dubai</li><li>can you rent yacht 1 hour dubai</li><li>yacht rental 2 hours dubai price</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row4-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>minimum yacht charter length</li><li>how long minimum yacht rental</li></ul>"
+      },
+      {
+        "id": "seed-row4-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://100yachts.ae/en/cheapest-yacht-rental-dubai/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — 2h weekday / 3h sunset Fri–Sun</li><li><a href=\"https://www.arabiansafariroyal.com/yacht-rental-dubai/\" target=\"_blank\" rel=\"noopener\">Arabian Safari Royal</a> — 2h minimum stated</li><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno</a> — 2h minimum FAQ</li><li><a href=\"https://goyacht.com/hourly-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">GoYacht</a> — Hourly durations table</li></ul>"
+      },
+      {
+        "id": "seed-row4-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "earlier-drafts-row-8": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row8-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row8-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row8-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row8-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 8 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Price page support — AED/hour by length; overlaps cheapest yacht rental dubai (~390/mo).</p>",
+    "entries": [
+      {
+        "id": "seed-row8-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>yacht rental prices dubai</li><li>yacht rental dubai price per hour</li><li>yacht rental price by size dubai</li><li>cheapest yacht rental dubai</li><li>luxury yacht price dubai per hour</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row8-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>yacht charter prices explained</li><li>how yacht rental pricing works</li></ul>"
+      },
+      {
+        "id": "seed-row8-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://100yachts.ae/en/prices/\" target=\"_blank\" rel=\"noopener\">100 Yachts prices</a> — Catalog AED/hour</li><li><a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> — CPC + volume table</li></ul>"
+      },
+      {
+        "id": "seed-row8-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "earlier-drafts-row-11": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row11-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row11-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row11-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row11-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 11 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> First-timer funnel — what to expect, Marina meet point, crew tips.</p>",
+    "entries": [
+      {
+        "id": "seed-row11-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>first time yacht charter dubai</li><li>first yacht rental dubai tips</li><li>beginner yacht charter dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row11-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>first time yacht charter guide</li><li>what to expect first yacht charter</li></ul>"
+      },
+      {
+        "id": "seed-row11-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row11-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "earlier-drafts-row-12": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row12-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row12-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row12-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row12-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 12 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Pre-charter checklist — global + Dubai ID/capacity rules.</p>",
+    "entries": [
+      {
+        "id": "seed-row12-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>what to know before chartering yacht dubai</li><li>before you book yacht dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row12-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>what to know before chartering a yacht</li><li>questions to ask yacht charter</li></ul>"
+      },
+      {
+        "id": "seed-row12-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row12-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "earlier-drafts-row-13": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row13-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row13-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row13-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row13-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 13 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Duration choice — 2h skyline vs 4h Burj Al Arab / swim.</p>",
+    "entries": [
+      {
+        "id": "seed-row13-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>how long to rent yacht dubai</li><li>best yacht rental duration dubai</li><li>3 hour vs 4 hour yacht dubai</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row13-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>how long should you charter a yacht</li><li>yacht charter length recommendation</li></ul>"
+      },
+      {
+        "id": "seed-row13-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li><li><a href=\"https://100yachts.ae/en/\" target=\"_blank\" rel=\"noopener\">100 Yachts</a> — Pricing / duration transparency</li><li><a href=\"https://dubaiyachtbooking.com/blog/\" target=\"_blank\" rel=\"noopener\">Dubai Yacht Booking</a> — Packing, routes, comparisons</li><li><a href=\"https://yachtrentalsdubai.ae/\" target=\"_blank\" rel=\"noopener\">YachtRentalsDubai.ae</a> — Terminology &amp; charter explainers</li></ul>"
+      },
+      {
+        "id": "seed-row13-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
+      }
+    ]
+  },
+  "earlier-drafts-row-15": {
+    "tabs": [
+      {
+        "id": "overview",
+        "label": "Overview",
+        "ref": "personal"
+      },
+      {
+        "id": "uae-kw",
+        "label": "UAE keywords",
+        "ref": "seed-row15-uae-kw"
+      },
+      {
+        "id": "global-kw",
+        "label": "Global keywords",
+        "ref": "seed-row15-global-kw"
+      },
+      {
+        "id": "uae-comp",
+        "label": "UAE competitors",
+        "ref": "seed-row15-uae-comp"
+      },
+      {
+        "id": "global-comp",
+        "label": "Global competitors",
+        "ref": "seed-row15-global-comp"
+      },
+      {
+        "id": "manual",
+        "label": "My manual search",
+        "ref": null
+      }
+    ],
+    "reviewStatus": "in-progress",
+    "personalNote": "<p><strong>Row 15 · Quality Node review</strong> (Mala — yacht rental Dubai)</p><p><strong>Intent:</strong> Abu Dhabi booking — Yas Marina, Corniche; separate from Dubai Marina SEO.</p>",
+    "entries": [
+      {
+        "id": "seed-row15-uae-kw",
+        "type": "long-research",
+        "title": "UAE keywords",
+        "body": "<h2>UAE / Dubai search queries for this topic</h2>\n<h3>UAE market context (sourced volumes)</h3>\n<p>Google Keyword Planner, UAE, English — summarized by <a href=\"https://www.bmmarketing.ae/yacht-charter-marketing-dubai/\" target=\"_blank\" rel=\"noopener\">BM Digital Marketing</a> &amp; <a href=\"https://bigalc.ae/blog/google-ads-cost-yacht-rental-dubai\" target=\"_blank\" rel=\"noopener\">Big AL</a> (Nov 2026). Related long-tails below are typical query patterns (autocomplete / SERP), not invented volumes.</p>\n<ul>\n<li>yacht rental dubai ~14,800/mo</li>\n<li>yacht party dubai ~2,400</li>\n<li>yacht trip dubai ~1,900</li>\n<li>boat rental dubai ~1,000</li>\n<li>yacht dubai marina ~1,000</li>\n<li>yacht charter dubai ~880</li>\n<li>luxury yacht rental dubai ~590</li>\n<li>yacht rental dubai price ~320</li>\n</ul>\n<h3>Topic-specific queries (UAE English)</h3><ul><li>how to book yacht abu dhabi</li><li>yacht rental abu dhabi</li><li>yacht charter abu dhabi</li><li>book yacht yas marina</li></ul><h3>FAQ / PAA-style (UAE renters)</h3><p>Answer how this topic affects <strong>booking a yacht in Dubai</strong> — crew, Marina/Harbour, ID, season, AED pricing.</p>"
+      },
+      {
+        "id": "seed-row15-global-kw",
+        "type": "long-research",
+        "title": "Global keywords",
+        "body": "<h2>Global informational queries</h2><p>Supporting section for E-E-A-T; shorter than UAE block unless topic is purely global.</p><h3>Core query patterns</h3><ul><li>how to book a yacht charter</li><li>yacht charter booking process</li></ul>"
+      },
+      {
+        "id": "seed-row15-uae-comp",
+        "type": "competitor",
+        "title": "UAE competitors",
+        "body": "<ul><li><a href=\"https://www.miral.ae/\" target=\"_blank\" rel=\"noopener\">Miral / Yas</a> — Abu Dhabi leisure context</li><li><a href=\"https://www.visitabudhabi.ae/\" target=\"_blank\" rel=\"noopener\">Visit Abu Dhabi</a> — Official tourism</li><li><a href=\"https://www.beno.com/yachts/\" target=\"_blank\" rel=\"noopener\">Beno Yachts</a> — Dubai charter fleet &amp; blogs</li><li><a href=\"https://yachtsindubai.com/blog/\" target=\"_blank\" rel=\"noopener\">YachtsInDubai</a> — Dubai rental SEO content hub</li></ul>"
+      },
+      {
+        "id": "seed-row15-global-comp",
+        "type": "competitor",
+        "title": "Global competitors",
+        "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
       }
     ]
   }

@@ -7,10 +7,12 @@ Same **UX as the Mala Yachts content hub**: burgundy sidebar, card grid, floatin
 - **Review queue** — 34 pre-loaded Quality Node Google Docs  
 - **Sheets & links** — add trackers and reference URLs  
 - **My notes & research** on each doc card (saved in browser)
-- **Pre-filled research seeds** — `data/note-seeds.json` (e.g. Row 17). Opens as **tabs** (UAE keywords, global keywords, UAE/global competitors, manual search); pre-filled reference on top, **your manual search** editor below each tab.
+- **Pre-filled research seeds** — all **34** docs have the same **tab** layout (Overview, UAE keywords, Global keywords, UAE competitors, Global competitors, My manual search). Pre-filled reference on top; **your manual search** in the editor below each tab.
+- Edit topic data in `scripts/generate_note_seeds.py` (sourced UAE volumes where cited), then rebuild.
 
-Regenerate cards from `data/documents.json`:
+Regenerate seeds + hub:
 
 ```bash
+python scripts/generate_note_seeds.py
 python _build_hub.py
 ```

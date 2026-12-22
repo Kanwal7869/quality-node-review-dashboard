@@ -1,9 +1,14 @@
 """Generate index.html — same UX as mala-dash, Quality Node content only."""
 import html
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent
+GEN_SEEDS = ROOT / "scripts" / "generate_note_seeds.py"
+if GEN_SEEDS.is_file():
+    subprocess.run([sys.executable, str(GEN_SEEDS)], check=True, cwd=ROOT)
 MALA = Path.home() / "mala-dash-0a49861941c7/index.html"
 DOCS = ROOT / "data/documents.json"
 SEEDS = ROOT / "data/note-seeds.json"
@@ -147,7 +152,7 @@ html_out = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="qn-build" content="research-tabs-v1">
+<meta name="qn-build" content="all-docs-seeds-v1">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}

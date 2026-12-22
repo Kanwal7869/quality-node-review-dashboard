@@ -2,10 +2,12 @@
   var QN_NOTE_SEEDS = __NOTE_SEEDS__;
   var QN_TAB_CONFIG = __TAB_CONFIG__;
   var QN_TAB_DEFAULT = [
-    { id: 'summary', label: 'Summary', ref: 'personal' },
-    { id: 'competitors', label: 'Competitors', ref: null },
-    { id: 'keywords', label: 'Keywords', ref: null },
-    { id: 'sources', label: 'Sources & other', ref: null }
+    { id: 'overview', label: 'Overview', ref: 'personal' },
+    { id: 'uae-kw', label: 'UAE keywords', ref: null },
+    { id: 'global-kw', label: 'Global keywords', ref: null },
+    { id: 'uae-comp', label: 'UAE competitors', ref: null },
+    { id: 'global-comp', label: 'Global competitors', ref: null },
+    { id: 'manual', label: 'My manual search', ref: null }
   ];
   function qnLoad() { try { return JSON.parse(localStorage.getItem(QN_NOTES)) || {}; } catch (e) { return {}; } }
   function qnSave(s) { localStorage.setItem(QN_NOTES, JSON.stringify(s)); }

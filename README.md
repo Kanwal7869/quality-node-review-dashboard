@@ -1,32 +1,15 @@
-# Quality Node — Manual Review Dashboard
+# Quality Node Review Dashboard
 
-Static dashboard for **34** Quality Node Google Docs that need manual review and competitor research (not yet on staging).
+Same **UX as the Mala Yachts content hub**: burgundy sidebar, card grid, floating **+** to add Google Docs/Sheets, paste links.
 
-## Features
+**Live:** https://kanwal7869.github.io/quality-node-review-dashboard/
 
-- Links to every Google Doc with sheet **row** numbers
-- Sections: **Awaiting your review** (28) and **Earlier drafts** (6)
-- Per document:
-  - Personal summary note
-  - Review status dropdown
-  - **+ Add research** for multiple entries (personal note, competitor research, long research notes, doc type, sources)
-- Search and filters (including “with notes” / “no notes yet”)
-- **Export / Import** notes as JSON (backup or second device)
+- **Review queue** — 34 pre-loaded Quality Node Google Docs  
+- **Sheets & links** — add trackers and reference URLs  
+- **My notes & research** on each doc card (saved in browser)
 
-Notes are stored in your browser (`localStorage`) on the deployed site.
-
-## Run locally
+Regenerate cards from `data/documents.json`:
 
 ```bash
-npx --yes serve .
+python _build_hub.py
 ```
-
-Open the URL shown (e.g. `http://localhost:3000`).
-
-## GitHub Pages
-
-This repo is set up for GitHub Pages from the `main` branch root.
-
-After push, enable **Settings → Pages → Source: Deploy from branch → main / (root)** if not already enabled.
-
-Your site will be at: `https://<username>.github.io/quality-node-review-dashboard/`

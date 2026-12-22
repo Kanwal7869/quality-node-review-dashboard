@@ -7,6 +7,7 @@ Same **UX as the Mala Yachts content hub**: burgundy sidebar, card grid, floatin
 - **Review queue** — 34 pre-loaded Quality Node Google Docs  
 - **Sheets & links** — add trackers and reference URLs  
 - **My notes & research** on each doc card (saved in browser)
+- **Pre-filled research seeds** — `data/note-seeds.json` (e.g. Row 17: UAE-first keywords, then global). Seeds merge into browser storage on first load; your edits are never overwritten once saved.
 
 Regenerate cards from `data/documents.json`:
 

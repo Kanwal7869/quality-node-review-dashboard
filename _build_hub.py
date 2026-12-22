@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 MALA = Path.home() / "mala-dash-0a49861941c7/index.html"
 DOCS = ROOT / "data/documents.json"
+SEEDS = ROOT / "data/note-seeds.json"
 
 mala = MALA.read_text(encoding="utf-8")
 # Extract style block from mala
@@ -51,6 +52,8 @@ hub_script = hub_script.replace("'mala-google-picker'", "'qn-google-picker'")
 hub_script = hub_script.replace("data.source !== 'mala-dash'", "data.source !== 'qn-dash'")
 
 data = json.loads(DOCS.read_text(encoding="utf-8"))
+note_seeds = json.loads(SEEDS.read_text(encoding="utf-8")) if SEEDS.is_file() else {}
+note_seeds_js = json.dumps(note_seeds, ensure_ascii=False)
 
 def card(doc, section):
     url = doc["url"].split("?")[0]
@@ -90,10 +93,37 @@ notes_modal = """
 </div>
 """
 
-notes_js = r"""
+notes_js = (
+    r"""
   var QN_NOTES = 'quality-node-review-v1';
+  var QN_NOTE_SEEDS = """
+    + note_seeds_js
+    + r""";
   function qnLoad() { try { return JSON.parse(localStorage.getItem(QN_NOTES)) || {}; } catch (e) { return {}; } }
   function qnSave(s) { localStorage.setItem(QN_NOTES, JSON.stringify(s)); }
+  function qnSeedCopy(qid) {
+    var raw = QN_NOTE_SEEDS[qid];
+    if (!raw) return null;
+    return JSON.parse(JSON.stringify(raw));
+  }
+  function qnApplySeeds() {
+    var all = qnLoad();
+    var changed = false;
+    Object.keys(QN_NOTE_SEEDS).forEach(function (qid) {
+      if (!all[qid]) {
+        all[qid] = qnSeedCopy(qid);
+        changed = true;
+      }
+    });
+    if (changed) qnSave(all);
+  }
+  function qnStateFor(qid) {
+    var st = qnLoad()[qid];
+    if (st && qnHas(st)) return st;
+    var seed = qnSeedCopy(qid);
+    if (seed) return seed;
+    return st || { personalNote: '', reviewStatus: 'pending', entries: [] };
+  }
   function htmlText(h) {
     if (!h) return '';
     var d = document.createElement('div');
@@ -219,7 +249,7 @@ notes_js = r"""
       var card = btn.closest('.card');
       openQn = card.getAttribute('data-qn-id');
       document.getElementById('notes-title').textContent = card.querySelector('.title').textContent;
-      var st = qnLoad()[openQn] || { personalNote: '', reviewStatus: 'pending', entries: [] };
+      var st = qnStateFor(openQn);
       setRteHtml(document.getElementById('notes-personal'), st.personalNote || '');
       document.getElementById('notes-status').value = st.reviewStatus || 'pending';
       renderEnt(st.entries || []);
@@ -244,8 +274,10 @@ notes_js = r"""
   });
   document.getElementById('notes-close').addEventListener('click', function () { persistQn(); nm.hidden = true; openQn = null; });
   nm.addEventListener('click', function (e) { if (e.target === nm) { persistQn(); nm.hidden = true; openQn = null; } });
+  qnApplySeeds();
   refreshNoteFlags();
 """
+)
 
 hub_script = hub_script.replace("})();", notes_js + "\n})();")
 

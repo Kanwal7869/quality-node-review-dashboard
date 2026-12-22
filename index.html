@@ -56,16 +56,29 @@
   .card .notes-btn:hover { background: #4a1c24; color: #fff; }
   .card.has-notes .notes-btn { border-color: #4a1c24; font-weight: 600; }
   #notes-modal[hidden] { display: none; }
-  #notes-modal { position: fixed; inset: 0; z-index: 50; background: rgba(30,16,18,.45); display: flex; align-items: center; justify-content: center; padding: 20px; }
-  .notes-box { width: min(520px, 100%); max-height: 90vh; overflow: auto; background: #fff; border-radius: 14px; padding: 18px; }
-  .notes-box h2 { margin: 0 0 12px; font-size: 17px; line-height: 1.35; }
-  .notes-box label { display: block; font-size: 13px; margin: 12px 0 6px; color: #444; }
-  .notes-box select, .notes-box textarea, .notes-box input[type=text] { width: 100%; border: 1px solid #e3ddd6; border-radius: 8px; padding: 8px; font: inherit; }
-  .notes-box textarea { min-height: 72px; resize: vertical; }
-  .research-row { border: 1px solid #ece6df; border-radius: 8px; padding: 10px; margin-top: 8px; background: #faf8f6; }
-  .research-row-head { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
-  .btn-secondary { border: 1px solid #e3ddd6; background: #fff; border-radius: 8px; padding: 8px 12px; cursor: pointer; }
-  .btn-row { display: flex; gap: 8px; margin-top: 14px; }
+  #notes-modal { position: fixed; inset: 0; z-index: 50; background: rgba(30,16,18,.45); display: flex; align-items: flex-start; justify-content: center; padding: 16px; overflow: auto; }
+  .notes-box { width: min(920px, 100%); max-height: none; margin: auto 0; background: #fff; border-radius: 14px; padding: 18px 20px 20px; box-shadow: 0 12px 40px rgba(30,16,18,.15); }
+  .notes-box h2 { margin: 0 0 8px; font-size: 17px; line-height: 1.35; }
+  .notes-hint { margin: 0 0 12px; font-size: 12px; color: #777; line-height: 1.45; }
+  .notes-box .field-label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; margin: 14px 0 6px; color: #444; font-weight: 600; }
+  .notes-box select, .notes-box input[type=text] { width: 100%; border: 1px solid #e3ddd6; border-radius: 8px; padding: 8px; font: inherit; }
+  .notes-status-row select { max-width: 220px; }
+  .rte-wrap { border: 1px solid #e3ddd6; border-radius: 10px; background: #fff; overflow: hidden; }
+  .rte-toolbar { display: flex; flex-wrap: wrap; gap: 4px; padding: 6px 8px; border-bottom: 1px solid #ece6df; background: #faf8f6; }
+  .rte-toolbar button { border: 1px solid #e3ddd6; background: #fff; border-radius: 6px; min-width: 28px; height: 28px; padding: 0 8px; font-size: 12px; cursor: pointer; color: #333; }
+  .rte-toolbar button:hover { background: #4a1c24; color: #fff; border-color: #4a1c24; }
+  .rte-toolbar button.tb-h { font-weight: 700; }
+  .rte-body { min-height: 140px; max-height: min(52vh, 520px); overflow: auto; padding: 12px 14px; font-size: 14px; line-height: 1.55; outline: none; }
+  .rte-body:focus { box-shadow: inset 0 0 0 2px rgba(74,28,36,.12); }
+  .rte-body h2 { font-size: 1.15rem; margin: 0.75em 0 0.35em; }
+  .rte-body h3 { font-size: 1rem; margin: 0.65em 0 0.3em; }
+  .rte-body p { margin: 0.35em 0; }
+  .rte-body ul, .rte-body ol { margin: 0.35em 0; padding-left: 1.4em; }
+  .research-row { border: 1px solid #ece6df; border-radius: 10px; padding: 10px; margin-top: 10px; background: #faf8f6; }
+  .research-row-head { display: flex; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; align-items: center; }
+  .research-row-head input { flex: 1; min-width: 140px; }
+  .btn-secondary { border: 1px solid #e3ddd6; background: #fff; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+  .btn-row { display: flex; gap: 8px; margin-top: 16px; position: sticky; bottom: 0; background: #fff; padding-top: 8px; border-top: 1px solid #ece6df; }
 
 </style>
 </head>
@@ -170,9 +183,18 @@
 <div id="notes-modal" hidden>
   <div class="notes-box" role="dialog" aria-labelledby="notes-title">
     <h2 id="notes-title"></h2>
-    <label>Review status<select id="notes-status"><option value="pending">Pending review</option><option value="in-progress">In progress</option><option value="research-done">Research done</option><option value="ready-staging">Ready for staging</option></select></label>
-    <label>Personal summary<textarea id="notes-personal" rows="3"></textarea></label>
-    <label>Research <button type="button" class="btn-secondary" id="notes-add-entry">+ Add</button></label>
+    <p class="notes-hint">Write as much as you need — full pages of notes. Use the toolbar for <strong>bold</strong>, headings, and lists. Everything stays here (not a new Google Doc). Paste from Docs/Sheets works.</p>
+    <label class="field-label notes-status-row">Review status
+      <select id="notes-status"><option value="pending">Pending review</option><option value="in-progress">In progress</option><option value="research-done">Research done</option><option value="ready-staging">Ready for staging</option></select>
+    </label>
+    <div class="field-label">Personal summary</div>
+    <div class="rte-wrap" id="wrap-personal">
+      <div class="rte-toolbar" data-for="notes-personal"></div>
+      <div id="notes-personal" class="rte-body" contenteditable="true" data-placeholder="Long-form review notes…"></div>
+    </div>
+    <div class="field-label">Research documents
+      <button type="button" class="btn-secondary" id="notes-add-entry">+ Add research page</button>
+    </div>
     <div id="notes-entries"></div>
     <div class="btn-row"><button type="button" class="btn-secondary" id="notes-close">Close</button></div>
   </div>
@@ -382,11 +404,17 @@
   var QN_NOTES = 'quality-node-review-v1';
   function qnLoad() { try { return JSON.parse(localStorage.getItem(QN_NOTES)) || {}; } catch (e) { return {}; } }
   function qnSave(s) { localStorage.setItem(QN_NOTES, JSON.stringify(s)); }
+  function htmlText(h) {
+    if (!h) return '';
+    var d = document.createElement('div');
+    d.innerHTML = h;
+    return (d.textContent || d.innerText || '').replace(/\s+/g, ' ').trim();
+  }
   function qnHas(st) {
     if (!st) return false;
-    if ((st.personalNote || '').trim()) return true;
+    if (htmlText(st.personalNote)) return true;
     if (st.reviewStatus && st.reviewStatus !== 'pending') return true;
-    return (st.entries || []).some(function (e) { return (e.title || e.body || '').trim(); });
+    return (st.entries || []).some(function (e) { return (e.title || '').trim() || htmlText(e.body); });
   }
   function refreshNoteFlags() {
     var s = qnLoad();
@@ -394,61 +422,138 @@
       c.classList.toggle('has-notes', qnHas(s[c.getAttribute('data-qn-id')]));
     });
   }
+  function setRteHtml(el, raw) {
+    if (!raw) { el.innerHTML = ''; return; }
+    if (raw.indexOf('<') === -1) {
+      el.innerHTML = '<p>' + raw.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'</p><p>') + '</p>';
+    } else {
+      el.innerHTML = raw;
+    }
+  }
+  function buildToolbar(toolbar, editor) {
+    toolbar.innerHTML = '';
+    var actions = [
+      { label: 'B', title: 'Bold', cmd: 'bold', cls: 'tb-h' },
+      { label: 'I', title: 'Italic', cmd: 'italic', cls: 'tb-i' },
+      { label: 'U', title: 'Underline', cmd: 'underline' },
+      { sep: true },
+      { label: 'H2', title: 'Heading 2', block: 'h2', cls: 'tb-h' },
+      { label: 'H3', title: 'Heading 3', block: 'h3', cls: 'tb-h' },
+      { sep: true },
+      { label: '• List', title: 'Bullet list', cmd: 'insertUnorderedList' },
+      { label: '1. List', title: 'Numbered list', cmd: 'insertOrderedList' },
+      { sep: true },
+      { label: 'Clear', title: 'Clear formatting', cmd: 'removeFormat' }
+    ];
+    actions.forEach(function (a) {
+      if (a.sep) {
+        toolbar.appendChild(document.createElement('span')).style.width = '4px';
+        return;
+      }
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = a.label;
+      b.title = a.title;
+      if (a.cls) b.className = a.cls;
+      b.addEventListener('mousedown', function (e) { e.preventDefault(); });
+      b.addEventListener('click', function () {
+        editor.focus();
+        if (a.block) document.execCommand('formatBlock', false, '<' + a.block + '>');
+        else document.execCommand(a.cmd, false, null);
+        persistQn();
+      });
+      toolbar.appendChild(b);
+    });
+  }
+  function wireRte(editor) {
+    var wrap = editor.closest('.rte-wrap');
+    var toolbar = wrap ? wrap.querySelector('.rte-toolbar') : null;
+    if (toolbar && !toolbar.dataset.wired) {
+      buildToolbar(toolbar, editor);
+      toolbar.dataset.wired = '1';
+    }
+    editor.addEventListener('input', debounceQn);
+    editor.addEventListener('blur', persistQn);
+  }
+  var persistT;
+  function debounceQn() { clearTimeout(persistT); persistT = setTimeout(persistQn, 400); }
   var openQn = null;
   var nm = document.getElementById('notes-modal');
+  function createEntryRow(ent, i) {
+    var row = document.createElement('div');
+    row.className = 'research-row';
+    row.setAttribute('data-id', ent.id || String(Date.now() + i));
+    row.innerHTML = '<div class="research-row-head"><select class="ent-type"><option value="competitor">Competitor</option><option value="long-research">Long research</option><option value="doc-type">Doc type</option><option value="sources">Sources</option><option value="personal">Personal</option></select><input class="ent-title" type="text" placeholder="Page title (optional)"><button type="button" class="ent-del btn-secondary" title="Remove">×</button></div><div class="rte-wrap"><div class="rte-toolbar"></div><div class="ent-body rte-body" contenteditable="true"></div></div>';
+    row.querySelector('.ent-type').value = ent.type || 'competitor';
+    row.querySelector('.ent-title').value = ent.title || '';
+    setRteHtml(row.querySelector('.ent-body'), ent.body || '');
+    wireRte(row.querySelector('.ent-body'));
+    row.querySelector('.ent-type').addEventListener('change', persistQn);
+    row.querySelector('.ent-title').addEventListener('input', debounceQn);
+    row.querySelector('.ent-del').addEventListener('click', function () {
+      row.remove();
+      persistQn();
+    });
+    return row;
+  }
   function renderEnt(entries) {
     var w = document.getElementById('notes-entries');
     w.innerHTML = '';
-    entries.forEach(function (ent, i) {
-      var row = document.createElement('div');
-      row.className = 'research-row';
-      row.setAttribute('data-id', ent.id || String(Date.now() + i));
-      row.innerHTML = '<div class="research-row-head"><select class="ent-type"><option value="competitor">Competitor</option><option value="long-research">Long notes</option><option value="doc-type">Doc type</option><option value="sources">Sources</option></select><input class="ent-title" type="text" placeholder="Title"><button type="button" class="ent-del btn-secondary">×</button></div><textarea class="ent-body" rows="3"></textarea>';
-      w.appendChild(row);
-      row.querySelector('.ent-type').value = ent.type || 'competitor';
-      row.querySelector('.ent-title').value = ent.title || '';
-      row.querySelector('.ent-body').value = ent.body || '';
-    });
-    w.querySelectorAll('.ent-type,.ent-title,.ent-body').forEach(function (el) {
-      el.addEventListener('input', persistQn);
-      el.addEventListener('change', persistQn);
-    });
-    w.querySelectorAll('.ent-del').forEach(function (b) {
-      b.addEventListener('click', function () {
-        b.closest('.research-row').remove();
-        persistQn();
-      });
-    });
+    entries.forEach(function (ent, i) { w.appendChild(createEntryRow(ent, i)); });
   }
   function persistQn() {
     if (!openQn) return;
-    var st = { personalNote: document.getElementById('notes-personal').value, reviewStatus: document.getElementById('notes-status').value, entries: [] };
+    var personal = document.getElementById('notes-personal');
+    var st = {
+      personalNote: personal.innerHTML,
+      reviewStatus: document.getElementById('notes-status').value,
+      entries: []
+    };
     document.querySelectorAll('#notes-entries .research-row').forEach(function (r) {
-      st.entries.push({ id: r.getAttribute('data-id'), type: r.querySelector('.ent-type').value, title: r.querySelector('.ent-title').value, body: r.querySelector('.ent-body').value });
+      st.entries.push({
+        id: r.getAttribute('data-id'),
+        type: r.querySelector('.ent-type').value,
+        title: r.querySelector('.ent-title').value,
+        body: r.querySelector('.ent-body').innerHTML
+      });
     });
-    var all = qnLoad(); all[openQn] = st; qnSave(all); refreshNoteFlags();
+    var all = qnLoad();
+    all[openQn] = st;
+    qnSave(all);
+    refreshNoteFlags();
   }
+  buildToolbar(document.querySelector('#wrap-personal .rte-toolbar'), document.getElementById('notes-personal'));
+  wireRte(document.getElementById('notes-personal'));
   document.querySelectorAll('.notes-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var card = btn.closest('.card');
       openQn = card.getAttribute('data-qn-id');
       document.getElementById('notes-title').textContent = card.querySelector('.title').textContent;
       var st = qnLoad()[openQn] || { personalNote: '', reviewStatus: 'pending', entries: [] };
-      document.getElementById('notes-personal').value = st.personalNote || '';
+      setRteHtml(document.getElementById('notes-personal'), st.personalNote || '');
       document.getElementById('notes-status').value = st.reviewStatus || 'pending';
       renderEnt(st.entries || []);
       nm.hidden = false;
+      document.getElementById('notes-personal').focus();
     });
   });
-  document.getElementById('notes-personal').addEventListener('input', persistQn);
   document.getElementById('notes-status').addEventListener('change', persistQn);
   document.getElementById('notes-add-entry').addEventListener('click', function () {
-    var st = qnLoad()[openQn] || { personalNote: '', reviewStatus: 'pending', entries: [] };
-    st.entries.push({ id: String(Date.now()), type: 'competitor', title: '', body: '' });
-    var all = qnLoad(); all[openQn] = st; qnSave(all); renderEnt(st.entries);
+    var all = qnLoad();
+    var st = all[openQn] || { personalNote: document.getElementById('notes-personal').innerHTML, reviewStatus: 'pending', entries: [] };
+  st.entries = st.entries || [];
+    var ent = { id: String(Date.now()), type: 'long-research', title: '', body: '<p></p>' };
+    st.entries.push(ent);
+    all[openQn] = st;
+    qnSave(all);
+    var w = document.getElementById('notes-entries');
+    var row = createEntryRow(ent, st.entries.length);
+    w.appendChild(row);
+    row.querySelector('.ent-body').focus();
+    persistQn();
   });
-  document.getElementById('notes-close').addEventListener('click', function () { nm.hidden = true; openQn = null; });
-  nm.addEventListener('click', function (e) { if (e.target === nm) { nm.hidden = true; openQn = null; } });
+  document.getElementById('notes-close').addEventListener('click', function () { persistQn(); nm.hidden = true; openQn = null; });
+  nm.addEventListener('click', function (e) { if (e.target === nm) { persistQn(); nm.hidden = true; openQn = null; } });
   refreshNoteFlags();
 
 })();

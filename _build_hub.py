@@ -40,6 +40,12 @@ notes_css = """
   .research-row { border: 1px solid #ece6df; border-radius: 10px; padding: 10px; margin-top: 10px; background: #faf8f6; }
   .research-row-head { display: flex; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; align-items: center; }
   .research-row-head input { flex: 1; min-width: 140px; }
+  .qn-builtin-research { border: 2px solid #4a1c24; border-radius: 10px; padding: 14px 16px; margin: 0 0 12px; background: #fff; max-height: min(58vh, 520px); overflow: auto; font-size: 14px; line-height: 1.55; }
+  .qn-builtin-research .qn-builtin-label { margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid #ece6df; font-size: 13px; font-weight: 700; color: #4a1c24; }
+  .qn-builtin-research h2 { font-size: 1.1rem; margin: 0.85em 0 0.4em; color: #4a1c24; }
+  .qn-builtin-research h3 { font-size: 1rem; margin: 0.75em 0 0.35em; }
+  .qn-builtin-entry-title { font-size: 1rem; margin: 1em 0 0.35em; padding-top: 0.5em; border-top: 1px dashed #e3ddd6; color: #333; }
+  .field-label-sub { font-size: 12px; color: #777; margin: 8px 0 6px; font-weight: 600; }
   .btn-secondary { border: 1px solid #e3ddd6; background: #fff; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
   .btn-row { display: flex; gap: 8px; margin-top: 16px; position: sticky; bottom: 0; background: #fff; padding-top: 8px; border-top: 1px solid #ece6df; }
 """
@@ -54,6 +60,19 @@ hub_script = hub_script.replace("data.source !== 'mala-dash'", "data.source !== 
 data = json.loads(DOCS.read_text(encoding="utf-8"))
 note_seeds = json.loads(SEEDS.read_text(encoding="utf-8")) if SEEDS.is_file() else {}
 note_seeds_js = json.dumps(note_seeds, ensure_ascii=False)
+
+def builtin_templates(seeds: dict) -> str:
+    chunks = []
+    for qid, seed in seeds.items():
+        inner = seed.get("personalNote") or ""
+        for ent in seed.get("entries") or []:
+            title = html.escape(ent.get("title") or "")
+            body = ent.get("body") or ""
+            inner += f'<h3 class="qn-builtin-entry-title">{title}</h3>{body}'
+        chunks.append(f'<template id="builtin-{html.escape(qid, quote=True)}">{inner}</template>')
+    return "\n".join(chunks)
+
+builtin_tpl_html = builtin_templates(note_seeds)
 
 def card(doc, section):
     url = doc["url"].split("?")[0]
@@ -84,9 +103,13 @@ notes_modal = """
       <div class="rte-toolbar" data-for="notes-personal"></div>
       <div id="notes-personal" class="rte-body" contenteditable="true" data-placeholder="Long-form review notes…"></div>
     </div>
-    <div class="field-label">Research documents
+    <div class="field-label">Research documents</div>
+    <div id="notes-builtin" class="qn-builtin-research" hidden></div>
+    <div class="field-label">Your editable research
       <button type="button" class="btn-secondary" id="notes-add-entry">+ Add research page</button>
+      <button type="button" class="btn-secondary" id="notes-copy-builtin">Copy keyword template below</button>
     </div>
+    <p class="field-label-sub">Keyword research for this doc appears in the box above (UAE first, then global). Use the button to copy into editable pages.</p>
     <div id="notes-entries"></div>
     <div class="btn-row">
       <button type="button" class="btn-secondary" id="notes-load-seed" hidden>Load keyword research template</button>
@@ -118,8 +141,19 @@ notes_js = (
   function qnHas(st) {
     if (!st) return false;
     if (htmlText(st.personalNote)) return true;
-    if (st.reviewStatus && st.reviewStatus !== 'pending') return true;
     return (st.entries || []).some(function (e) { return (e.title || '').trim() || htmlText(e.body); });
+  }
+  function renderBuiltin(qid) {
+    var box = document.getElementById('notes-builtin');
+    var tpl = document.getElementById('builtin-' + qid);
+    if (!box) return;
+    if (!tpl || !htmlText(tpl.innerHTML)) {
+      box.hidden = true;
+      box.innerHTML = '';
+      return;
+    }
+    box.hidden = false;
+    box.innerHTML = '<p class="qn-builtin-label">Keyword research — UAE / Dubai first, then global (queries, competitors, H2 plan)</p>' + tpl.innerHTML;
   }
   function qnApplySeeds() {
     var all = qnLoad();
@@ -156,6 +190,14 @@ notes_js = (
     renderEnt(seed.entries || []);
     refreshNoteFlags();
     document.getElementById('notes-load-seed').hidden = true;
+    updateSeedButtons();
+  }
+  function updateSeedButtons() {
+    var hasTpl = openQn && document.getElementById('builtin-' + openQn);
+    var copyBtn = document.getElementById('notes-copy-builtin');
+    var loadBtn = document.getElementById('notes-load-seed');
+    if (copyBtn) copyBtn.hidden = !hasTpl;
+    if (loadBtn) loadBtn.hidden = !hasTpl || qnHas(qnLoad()[openQn]);
   }
   function refreshNoteFlags() {
     var s = qnLoad();
@@ -270,17 +312,29 @@ notes_js = (
       var card = btn.closest('.card');
       openQn = card.getAttribute('data-qn-id');
       document.getElementById('notes-title').textContent = card.querySelector('.title').textContent;
-      var st = qnStateFor(openQn);
+      renderBuiltin(openQn);
+      var seed = qnSeedCopy(openQn);
+      var all = qnLoad();
+      var st = all[openQn];
+      if (seed && !qnHas(st)) {
+        all[openQn] = seed;
+        qnSave(all);
+        st = seed;
+      } else {
+        st = qnStateFor(openQn);
+      }
       setRteHtml(document.getElementById('notes-personal'), st.personalNote || '');
       document.getElementById('notes-status').value = st.reviewStatus || 'pending';
       renderEnt(st.entries || []);
-      var loadSeedBtn = document.getElementById('notes-load-seed');
-      loadSeedBtn.hidden = !QN_NOTE_SEEDS[openQn] || qnHas(qnLoad()[openQn]);
+      updateSeedButtons();
       nm.hidden = false;
-      document.getElementById('notes-personal').focus();
+      var builtin = document.getElementById('notes-builtin');
+      if (builtin && !builtin.hidden) builtin.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      else document.getElementById('notes-personal').focus();
     });
   });
   document.getElementById('notes-load-seed').addEventListener('click', qnLoadSeedIntoModal);
+  document.getElementById('notes-copy-builtin').addEventListener('click', function () { qnLoadSeedIntoModal(); });
   document.getElementById('notes-status').addEventListener('change', persistQn);
   document.getElementById('notes-add-entry').addEventListener('click', function () {
     var all = qnLoad();
@@ -311,7 +365,7 @@ html_out = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="qn-build" content="seed-row17-v2">
+<meta name="qn-build" content="seed-row17-v3-builtin">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}
@@ -382,6 +436,9 @@ html_out = f"""<!DOCTYPE html>
     </details>
     <p id="add-error"></p>
   </div>
+</div>
+<div id="qn-builtin-templates" hidden aria-hidden="true">
+{builtin_tpl_html}
 </div>
 {notes_modal}
 {hub_script}

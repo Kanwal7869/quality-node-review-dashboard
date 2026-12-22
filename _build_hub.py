@@ -88,7 +88,10 @@ notes_modal = """
       <button type="button" class="btn-secondary" id="notes-add-entry">+ Add research page</button>
     </div>
     <div id="notes-entries"></div>
-    <div class="btn-row"><button type="button" class="btn-secondary" id="notes-close">Close</button></div>
+    <div class="btn-row">
+      <button type="button" class="btn-secondary" id="notes-load-seed" hidden>Load keyword research template</button>
+      <button type="button" class="btn-secondary" id="notes-close">Close</button>
+    </div>
   </div>
 </div>
 """
@@ -106,24 +109,6 @@ notes_js = (
     if (!raw) return null;
     return JSON.parse(JSON.stringify(raw));
   }
-  function qnApplySeeds() {
-    var all = qnLoad();
-    var changed = false;
-    Object.keys(QN_NOTE_SEEDS).forEach(function (qid) {
-      if (!all[qid]) {
-        all[qid] = qnSeedCopy(qid);
-        changed = true;
-      }
-    });
-    if (changed) qnSave(all);
-  }
-  function qnStateFor(qid) {
-    var st = qnLoad()[qid];
-    if (st && qnHas(st)) return st;
-    var seed = qnSeedCopy(qid);
-    if (seed) return seed;
-    return st || { personalNote: '', reviewStatus: 'pending', entries: [] };
-  }
   function htmlText(h) {
     if (!h) return '';
     var d = document.createElement('div');
@@ -135,6 +120,42 @@ notes_js = (
     if (htmlText(st.personalNote)) return true;
     if (st.reviewStatus && st.reviewStatus !== 'pending') return true;
     return (st.entries || []).some(function (e) { return (e.title || '').trim() || htmlText(e.body); });
+  }
+  function qnApplySeeds() {
+    var all = qnLoad();
+    var changed = false;
+    Object.keys(QN_NOTE_SEEDS).forEach(function (qid) {
+      if (!all[qid] || !qnHas(all[qid])) {
+        all[qid] = qnSeedCopy(qid);
+        changed = true;
+      }
+    });
+    if (changed) qnSave(all);
+  }
+  function qnStateFor(qid) {
+    var all = qnLoad();
+    var st = all[qid];
+    if (st && qnHas(st)) return st;
+    var seed = qnSeedCopy(qid);
+    if (seed) {
+      all[qid] = seed;
+      qnSave(all);
+      return seed;
+    }
+    return st || { personalNote: '', reviewStatus: 'pending', entries: [] };
+  }
+  function qnLoadSeedIntoModal() {
+    if (!openQn || !QN_NOTE_SEEDS[openQn]) return;
+  var seed = qnSeedCopy(openQn);
+    if (!seed) return;
+    var all = qnLoad();
+    all[openQn] = seed;
+    qnSave(all);
+    setRteHtml(document.getElementById('notes-personal'), seed.personalNote || '');
+    document.getElementById('notes-status').value = seed.reviewStatus || 'pending';
+    renderEnt(seed.entries || []);
+    refreshNoteFlags();
+    document.getElementById('notes-load-seed').hidden = true;
   }
   function refreshNoteFlags() {
     var s = qnLoad();
@@ -253,10 +274,13 @@ notes_js = (
       setRteHtml(document.getElementById('notes-personal'), st.personalNote || '');
       document.getElementById('notes-status').value = st.reviewStatus || 'pending';
       renderEnt(st.entries || []);
+      var loadSeedBtn = document.getElementById('notes-load-seed');
+      loadSeedBtn.hidden = !QN_NOTE_SEEDS[openQn] || qnHas(qnLoad()[openQn]);
       nm.hidden = false;
       document.getElementById('notes-personal').focus();
     });
   });
+  document.getElementById('notes-load-seed').addEventListener('click', qnLoadSeedIntoModal);
   document.getElementById('notes-status').addEventListener('change', persistQn);
   document.getElementById('notes-add-entry').addEventListener('click', function () {
     var all = qnLoad();
@@ -287,6 +311,7 @@ html_out = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="qn-build" content="seed-row17-v2">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}

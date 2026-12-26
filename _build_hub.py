@@ -24,7 +24,11 @@ base_css = mala[style_start:style_end]
 notes_css = """
   .qn-aside-hint { font-size: 11px; line-height: 1.4; opacity: .88; margin: -6px 0 14px; color: #f6efe9; }
   .qn-aside-hint strong { color: #fff; }
-  aside button.tab[data-panel="cloud-research"] { border: 1px solid rgba(255,255,255,.35); margin-top: 4px; }
+  aside button.tab.tab-cloud { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.4); font-weight: 600; }
+  aside button.tab.tab-cloud.active { background: rgba(255,255,255,.22); }
+  .qn-cloud-banner { display: block; margin: 0 0 20px; padding: 14px 18px; background: #4a1c24; color: #fff; text-decoration: none; border-radius: 10px; font-weight: 600; font-size: 15px; line-height: 1.4; }
+  .qn-cloud-banner:hover { background: #6b2a36; color: #fff; }
+  .qn-build-tag { font-size: 10px; opacity: .55; margin: 16px 0 0; }
   .card .notes-btn { align-self: flex-start; border: 1px solid #e3ddd6; background: #faf8f6; color: #4a1c24; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; }
   .card .notes-btn:hover { background: #4a1c24; color: #fff; }
   .card.has-notes .notes-btn { border-color: #4a1c24; font-weight: 600; }
@@ -179,6 +183,33 @@ notes_js = _notes_js_tpl.replace("__NOTE_SEEDS__", note_seeds_js).replace(
     "__TAB_CONFIG__", tab_config_js
 )
 
+hub_script = hub_script.replace(
+    """  document.querySelectorAll('aside button.tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('aside button.tab').forEach(function (b) { b.classList.remove('active'); });
+      document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('show'); });
+      btn.classList.add('active');
+      document.getElementById(btn.getAttribute('data-panel')).classList.add('show');
+    });
+  });""",
+    """  function showPanel(id) {
+    document.querySelectorAll('aside button.tab').forEach(function (b) { b.classList.remove('active'); });
+    document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('show'); });
+    var btn = document.querySelector('aside button.tab[data-panel="' + id + '"]');
+    var panel = document.getElementById(id);
+    if (btn) btn.classList.add('active');
+    if (panel) panel.classList.add('show');
+  }
+  document.querySelectorAll('aside button.tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      showPanel(btn.getAttribute('data-panel'));
+    });
+  });
+  if (location.hash === '#cloud-research' || location.hash === '#cloud') showPanel('cloud-research');
+  window.addEventListener('hashchange', function () {
+    if (location.hash === '#cloud-research' || location.hash === '#cloud') showPanel('cloud-research');
+  });""",
+)
 hub_script = hub_script.replace("})();", notes_js + "\n" + _cloud_js + "\n})();")
 
 html_out = f"""<!DOCTYPE html>
@@ -187,7 +218,9 @@ html_out = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="qn-build" content="cloud-sidebar-panel-v2">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="qn-build" content="cloud-sidebar-panel-v3">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}
@@ -197,12 +230,13 @@ html_out = f"""<!DOCTYPE html>
 <body>
 <aside>
   <h1>Quality Node</h1>
-  <p class="qn-aside-hint">Sidebar: open <strong>Cloud important research</strong> (3rd item) for shared Claude links.</p>
+  <button class="tab tab-cloud" data-panel="cloud-research">Cloud important research</button>
   <button class="tab active" data-panel="review">Review queue</button>
   <button class="tab" data-panel="extras">Sheets &amp; links</button>
-  <button class="tab" data-panel="cloud-research">Cloud important research</button>
+  <p class="qn-build-tag">Build: cloud-v3</p>
 </aside>
 <main>
+  <a class="qn-cloud-banner" href="cloud-research.html">Cloud important research — open your 3 Claude share links</a>
   <div class="panel show" id="review">
     <h2>Manual review queue</h2>
     <p class="note">34 Google Docs not on staging — your manual review &amp; competitor research. Use <strong>+</strong> to add more docs or sheets.</p>
@@ -285,4 +319,34 @@ html_out = f"""<!DOCTYPE html>
 """
 
 (ROOT / "index.html").write_text(html_out, encoding="utf-8")
-print("Wrote index.html,", len(awaiting) + len(earlier), "docs")
+
+cloud_standalone = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<title>Cloud important research — Quality Node</title>
+<style>
+  body {{ margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background: #f5f3ef; color: #222; padding: 24px; line-height: 1.5; }}
+  .wrap {{ max-width: 720px; margin: 0 auto; background: #fff; border-radius: 14px; padding: 24px 28px; box-shadow: 0 8px 28px rgba(30,16,18,.08); }}
+  h1 {{ margin: 0 0 8px; font-size: 22px; color: #4a1c24; }}
+  .back {{ display: inline-block; margin-bottom: 20px; color: #4a1c24; font-weight: 600; }}
+  ul {{ padding-left: 1.2em; }}
+  li {{ margin: 12px 0; }}
+  a {{ color: #4a1c24; }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html#cloud-research">← Back to dashboard</a>
+  <h1>Cloud important research</h1>
+  <p>Shared Claude conversations for the whole project (not inside each doc&rsquo;s notes).</p>
+  <div>{cloud_links_block}</div>
+</div>
+</body>
+</html>
+"""
+(ROOT / "cloud-research.html").write_text(cloud_standalone, encoding="utf-8")
+
+print("Wrote index.html, cloud-research.html,", len(awaiting) + len(earlier), "docs")

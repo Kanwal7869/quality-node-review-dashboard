@@ -76,7 +76,12 @@ notes_css = """
   a.card.cloud-card:focus-visible { outline: 2px solid #4a1c24; outline-offset: 2px; }
   a.card.cloud-card .cloud-card-cta { margin-top: auto; align-self: flex-start; background: #4a1c24; color: #fff; padding: 8px 14px; border-radius: 6px; font-size: 14px; }
   a.card.cloud-card:hover .cloud-card-cta { background: #6b2a36; }
-  body.cloud-panel-active #add-doc { display: none; }
+  .card.cloud-card-user { position: relative; padding-right: 16px; }
+  .card.cloud-card-user .remove { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border: 0; border-radius: 50%; background: #f3eeea; color: #4a1c24; cursor: pointer; font-size: 18px; line-height: 1; }
+  .card.cloud-card-user .remove:hover { background: #4a1c24; color: #fff; }
+  .card.cloud-card-user a.cloud-open { margin-top: auto; align-self: flex-start; text-decoration: none; background: #4a1c24; color: #fff; padding: 8px 14px; border-radius: 6px; font-size: 14px; }
+  .card.cloud-card-user a.cloud-open:hover { background: #6b2a36; }
+  #cloud-add-modal[hidden] { display: none; }
 """
 
 script_start = mala.index("<script>")
@@ -203,6 +208,7 @@ hub_script = hub_script.replace(
     var panel = document.getElementById(id);
     if (btn) btn.classList.add('active');
     if (panel) panel.classList.add('show');
+    document.body.classList.toggle('cloud-panel-active', id === 'cloud-research');
   }
   document.querySelectorAll('aside button.tab').forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -212,6 +218,17 @@ hub_script = hub_script.replace(
   if (location.hash === '#cloud-research' || location.hash === '#cloud') showPanel('cloud-research');
   window.addEventListener('hashchange', function () {
     if (location.hash === '#cloud-research' || location.hash === '#cloud') showPanel('cloud-research');
+  });""",
+)
+hub_script = hub_script.replace(
+    "  document.getElementById('add-doc').addEventListener('click', openModal);",
+    """  document.getElementById('add-doc').addEventListener('click', function () {
+    var cloud = document.getElementById('cloud-research');
+    if (cloud && cloud.classList.contains('show') && typeof window.qnOpenCloudAddModal === 'function') {
+      window.qnOpenCloudAddModal();
+      return;
+    }
+    openModal();
   });""",
 )
 hub_script = hub_script.replace("})();", notes_js + "\n" + _cloud_js + "\n})();")
@@ -224,7 +241,7 @@ html_out = f"""<!DOCTYPE html>
 <meta name="robots" content="noindex, nofollow">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
-<meta name="qn-build" content="cloud-sidebar-panel-v4">
+<meta name="qn-build" content="cloud-sidebar-panel-v5">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}
@@ -237,7 +254,7 @@ html_out = f"""<!DOCTYPE html>
   <button class="tab tab-cloud" data-panel="cloud-research">Cloud important research</button>
   <button class="tab active" data-panel="review">Review queue</button>
   <button class="tab" data-panel="extras">Sheets &amp; links</button>
-  <p class="qn-build-tag">Build: cloud-v4</p>
+  <p class="qn-build-tag">Build: cloud-v5</p>
 </aside>
 <main>
   <a class="qn-cloud-banner" href="cloud-research.html">Cloud important research — open your 3 Claude share links</a>
@@ -275,6 +292,11 @@ html_out = f"""<!DOCTYPE html>
       <h3>Curated links</h3>
       {cloud_links_block}
     </section>
+    <section class="group">
+      <h3>Your added links</h3>
+      <p class="note" style="margin: -4px 0 12px;">Use the <strong>+</strong> button to add Claude share or artifact links (saved in your browser).</p>
+      <div class="grid cloud-links-grid" id="cloud-user-grid"></div>
+    </section>
     <div class="field-label" style="margin-top: 16px;">Your links &amp; notes</div>
     <p class="field-label-sub">Paste more cloud links or notes here (saved in your browser). Repo links above come from <code>data/cloud-research.json</code>.</p>
     <div class="rte-wrap" id="wrap-cloud-notes">
@@ -283,8 +305,22 @@ html_out = f"""<!DOCTYPE html>
     </div>
   </div>
 </main>
-<button type="button" id="add-doc" aria-label="Add a document">+</button>
+<button type="button" id="add-doc" aria-label="Add item">+</button>
 <div id="add-toast" hidden></div>
+<div id="cloud-add-modal" hidden>
+  <div class="modal" role="dialog" aria-labelledby="cloud-add-title">
+    <div class="modal-head">
+      <h2 id="cloud-add-title">Add Claude link</h2>
+      <button type="button" id="cloud-add-close" aria-label="Close">×</button>
+    </div>
+    <p class="modal-help">Paste a <strong>claude.ai/share/…</strong> or <strong>claude.ai/artifact/…</strong> link. It appears as a card under <em>Your added links</em>.</p>
+    <input id="cloud-add-url" type="url" placeholder="https://claude.ai/share/… or artifact/…">
+    <input id="cloud-add-title-input" type="text" placeholder="Title on the card">
+    <input id="cloud-add-note" type="text" placeholder="Short description (optional)">
+    <button type="button" id="cloud-add-confirm">Add to cloud research</button>
+    <p id="cloud-add-error"></p>
+  </div>
+</div>
 <div id="add-modal" hidden>
   <div class="modal" role="dialog" aria-labelledby="add-title">
     <div class="modal-head">

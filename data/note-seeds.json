@@ -141,7 +141,7 @@
         "id": "seed-row18-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -214,7 +214,7 @@
         "id": "seed-row19-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -287,7 +287,7 @@
         "id": "seed-row20-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -360,7 +360,7 @@
         "id": "seed-row21-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -433,7 +433,7 @@
         "id": "seed-row22-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -506,7 +506,7 @@
         "id": "seed-row23-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -579,7 +579,7 @@
         "id": "seed-row25-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -652,7 +652,7 @@
         "id": "seed-row26-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -725,7 +725,7 @@
         "id": "seed-row31-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -798,7 +798,7 @@
         "id": "seed-row32-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -871,7 +871,7 @@
         "id": "seed-row33-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -944,7 +944,7 @@
         "id": "seed-row34-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1017,7 +1017,7 @@
         "id": "seed-row35-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1090,7 +1090,7 @@
         "id": "seed-row37-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1163,7 +1163,7 @@
         "id": "seed-row38-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1236,7 +1236,7 @@
         "id": "seed-row39-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1309,7 +1309,7 @@
         "id": "seed-row40-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1382,7 +1382,7 @@
         "id": "seed-row41-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1455,7 +1455,7 @@
         "id": "seed-row42-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1528,7 +1528,7 @@
         "id": "seed-row43-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1601,7 +1601,7 @@
         "id": "seed-row45-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1674,7 +1674,7 @@
         "id": "seed-row46-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1747,7 +1747,7 @@
         "id": "seed-row47-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1820,7 +1820,7 @@
         "id": "seed-row48-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1893,7 +1893,7 @@
         "id": "seed-row49-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1966,7 +1966,7 @@
         "id": "seed-row50-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2039,7 +2039,7 @@
         "id": "seed-row51-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2112,7 +2112,7 @@
         "id": "seed-row4-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2185,7 +2185,7 @@
         "id": "seed-row8-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2258,7 +2258,7 @@
         "id": "seed-row11-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2331,7 +2331,7 @@
         "id": "seed-row12-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2404,7 +2404,7 @@
         "id": "seed-row13-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2477,7 +2477,7 @@
         "id": "seed-row15-cloud",
         "type": "sources",
         "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
+        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   }

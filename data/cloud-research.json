@@ -1,5 +1,21 @@
 {
-  "comment": "Add curated cloud research links here. 'global' shows on every doc; 'docs' overrides/adds per data-qn-id (e.g. awaiting-review-row-17).",
-  "global": [],
+  "comment": "Add curated cloud research links here. 'global' shows on every doc; 'docs' adds per data-qn-id (e.g. awaiting-review-row-17).",
+  "global": [
+    [
+      "https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d",
+      "Claude share — research 1",
+      "Cloud keyword / research conversation"
+    ],
+    [
+      "https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480",
+      "Claude share — research 2",
+      "Cloud keyword / research conversation"
+    ],
+    [
+      "https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7",
+      "Claude share — research 3",
+      "Cloud keyword / research conversation"
+    ]
+  ],
   "docs": {}
 }

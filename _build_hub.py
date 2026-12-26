@@ -70,8 +70,12 @@ notes_css = """
   .field-label-sub { font-size: 12px; color: #777; margin: 4px 0 6px; font-weight: 500; line-height: 1.45; }
   .btn-secondary { border: 1px solid #e3ddd6; background: #fff; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
   .btn-row { display: flex; gap: 8px; margin-top: 16px; position: sticky; bottom: 0; background: #fff; padding-top: 8px; border-top: 1px solid #ece6df; }
-  #cloud-research { max-width: 920px; }
-  #cloud-research .qn-builtin-research { max-height: none; }
+  #cloud-research { max-width: 100%; }
+  a.card.cloud-card { text-decoration: none; color: inherit; cursor: pointer; transition: border-color .15s ease, box-shadow .15s ease; }
+  a.card.cloud-card:hover { border-color: #4a1c24; box-shadow: 0 4px 18px rgba(74,28,36,.12); }
+  a.card.cloud-card:focus-visible { outline: 2px solid #4a1c24; outline-offset: 2px; }
+  a.card.cloud-card .cloud-card-cta { margin-top: auto; align-self: flex-start; background: #4a1c24; color: #fff; padding: 8px 14px; border-radius: 6px; font-size: 14px; }
+  a.card.cloud-card:hover .cloud-card-cta { background: #6b2a36; }
   body.cloud-panel-active #add-doc { display: none; }
 """
 
@@ -121,23 +125,23 @@ CLOUD_FILE = ROOT / "data" / "cloud-research.json"
 
 def cloud_global_links_html() -> str:
     if not CLOUD_FILE.is_file():
-        return "<p><em>No cloud links configured yet.</em></p>"
+        return '<p class="note"><em>No cloud links configured yet.</em></p>'
     catalog = json.loads(CLOUD_FILE.read_text(encoding="utf-8"))
     items = catalog.get("global") or []
     if not items:
-        return "<p><em>Add links in <code>data/cloud-research.json</code> → <code>global</code>.</em></p>"
-    out = "<ul>"
+        return '<p class="note"><em>Add links in <code>data/cloud-research.json</code> → <code>global</code>.</em></p>'
+    cards = []
     for it in items:
         url, label, note = it[0], it[1], it[2] if len(it) > 2 else ""
-        out += (
-            f'<li><a href="{html.escape(url)}" target="_blank" rel="noopener">'
-            f"{html.escape(label)}</a>"
+        kind = note if note else "Claude.ai share"
+        cards.append(
+            f'        <a class="card cloud-card" href="{html.escape(url, quote=True)}" '
+            f'target="_blank" rel="noopener noreferrer">'
+            f'<div class="title">{html.escape(label)}</div>'
+            f'<div class="kind">{html.escape(kind)}</div>'
+            f'<span class="cloud-card-cta">Open in new tab</span></a>'
         )
-        if note:
-            out += f" — {html.escape(note)}"
-        out += "</li>"
-    out += "</ul>"
-    return out
+    return '<div class="grid cloud-links-grid">\n' + "\n".join(cards) + "\n      </div>"
 
 
 cloud_links_block = cloud_global_links_html()
@@ -220,7 +224,7 @@ html_out = f"""<!DOCTYPE html>
 <meta name="robots" content="noindex, nofollow">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
-<meta name="qn-build" content="cloud-sidebar-panel-v3">
+<meta name="qn-build" content="cloud-sidebar-panel-v4">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}
@@ -233,7 +237,7 @@ html_out = f"""<!DOCTYPE html>
   <button class="tab tab-cloud" data-panel="cloud-research">Cloud important research</button>
   <button class="tab active" data-panel="review">Review queue</button>
   <button class="tab" data-panel="extras">Sheets &amp; links</button>
-  <p class="qn-build-tag">Build: cloud-v3</p>
+  <p class="qn-build-tag">Build: cloud-v4</p>
 </aside>
 <main>
   <a class="qn-cloud-banner" href="cloud-research.html">Cloud important research — open your 3 Claude share links</a>
@@ -267,10 +271,10 @@ html_out = f"""<!DOCTYPE html>
   <div class="panel" id="cloud-research">
     <h2>Cloud important research</h2>
     <p class="note">Separate from per-doc notes — shared Claude, Drive, Sheets, or other cloud research links for the whole project.</p>
-    <div class="qn-builtin-research">
-      <p class="qn-builtin-label">Curated links</p>
+    <section class="group">
+      <h3>Curated links</h3>
       {cloud_links_block}
-    </div>
+    </section>
     <div class="field-label" style="margin-top: 16px;">Your links &amp; notes</div>
     <p class="field-label-sub">Paste more cloud links or notes here (saved in your browser). Repo links above come from <code>data/cloud-research.json</code>.</p>
     <div class="rte-wrap" id="wrap-cloud-notes">
@@ -329,20 +333,31 @@ cloud_standalone = f"""<!DOCTYPE html>
 <title>Cloud important research — Quality Node</title>
 <style>
   body {{ margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background: #f5f3ef; color: #222; padding: 24px; line-height: 1.5; }}
-  .wrap {{ max-width: 720px; margin: 0 auto; background: #fff; border-radius: 14px; padding: 24px 28px; box-shadow: 0 8px 28px rgba(30,16,18,.08); }}
+  .wrap {{ max-width: 1100px; margin: 0 auto; }}
   h1 {{ margin: 0 0 8px; font-size: 22px; color: #4a1c24; }}
-  .back {{ display: inline-block; margin-bottom: 20px; color: #4a1c24; font-weight: 600; }}
-  ul {{ padding-left: 1.2em; }}
-  li {{ margin: 12px 0; }}
-  a {{ color: #4a1c24; }}
+  .note {{ color: #666; margin: 0 0 20px; }}
+  .back {{ display: inline-block; margin-bottom: 20px; color: #4a1c24; font-weight: 600; text-decoration: none; }}
+  .back:hover {{ text-decoration: underline; }}
+  .group h3 {{ font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #7a6a6f; margin: 0 0 12px; }}
+  .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }}
+  .card {{ position: relative; background: #fff; border: 1px solid #e3ddd6; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }}
+  .card .title {{ font-weight: 600; font-size: 15px; line-height: 1.35; }}
+  .card .kind {{ font-size: 12px; color: #7a6a6f; }}
+  a.card.cloud-card {{ text-decoration: none; color: inherit; cursor: pointer; transition: border-color .15s ease, box-shadow .15s ease; }}
+  a.card.cloud-card:hover {{ border-color: #4a1c24; box-shadow: 0 4px 18px rgba(74,28,36,.12); }}
+  a.card.cloud-card .cloud-card-cta {{ margin-top: auto; align-self: flex-start; background: #4a1c24; color: #fff; padding: 8px 14px; border-radius: 6px; font-size: 14px; }}
+  a.card.cloud-card:hover .cloud-card-cta {{ background: #6b2a36; }}
 </style>
 </head>
 <body>
 <div class="wrap">
   <a class="back" href="index.html#cloud-research">← Back to dashboard</a>
   <h1>Cloud important research</h1>
-  <p>Shared Claude conversations for the whole project (not inside each doc&rsquo;s notes).</p>
-  <div>{cloud_links_block}</div>
+  <p class="note">Shared Claude conversations for the whole project (not inside each doc&rsquo;s notes). Click a card to open.</p>
+  <section class="group">
+    <h3>Curated links</h3>
+    {cloud_links_block}
+  </section>
 </div>
 </body>
 </html>

@@ -7,20 +7,35 @@
 <title>Cloud important research — Quality Node</title>
 <style>
   body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background: #f5f3ef; color: #222; padding: 24px; line-height: 1.5; }
-  .wrap { max-width: 720px; margin: 0 auto; background: #fff; border-radius: 14px; padding: 24px 28px; box-shadow: 0 8px 28px rgba(30,16,18,.08); }
+  .wrap { max-width: 1100px; margin: 0 auto; }
   h1 { margin: 0 0 8px; font-size: 22px; color: #4a1c24; }
-  .back { display: inline-block; margin-bottom: 20px; color: #4a1c24; font-weight: 600; }
-  ul { padding-left: 1.2em; }
-  li { margin: 12px 0; }
-  a { color: #4a1c24; }
+  .note { color: #666; margin: 0 0 20px; }
+  .back { display: inline-block; margin-bottom: 20px; color: #4a1c24; font-weight: 600; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  .group h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #7a6a6f; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+  .card { position: relative; background: #fff; border: 1px solid #e3ddd6; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .card .title { font-weight: 600; font-size: 15px; line-height: 1.35; }
+  .card .kind { font-size: 12px; color: #7a6a6f; }
+  a.card.cloud-card { text-decoration: none; color: inherit; cursor: pointer; transition: border-color .15s ease, box-shadow .15s ease; }
+  a.card.cloud-card:hover { border-color: #4a1c24; box-shadow: 0 4px 18px rgba(74,28,36,.12); }
+  a.card.cloud-card .cloud-card-cta { margin-top: auto; align-self: flex-start; background: #4a1c24; color: #fff; padding: 8px 14px; border-radius: 6px; font-size: 14px; }
+  a.card.cloud-card:hover .cloud-card-cta { background: #6b2a36; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <a class="back" href="index.html#cloud-research">← Back to dashboard</a>
   <h1>Cloud important research</h1>
-  <p>Shared Claude conversations for the whole project (not inside each doc&rsquo;s notes).</p>
-  <div><ul><li><a href="https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d" target="_blank" rel="noopener">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href="https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480" target="_blank" rel="noopener">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href="https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7" target="_blank" rel="noopener">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul></div>
+  <p class="note">Shared Claude conversations for the whole project (not inside each doc&rsquo;s notes). Click a card to open.</p>
+  <section class="group">
+    <h3>Curated links</h3>
+    <div class="grid cloud-links-grid">
+        <a class="card cloud-card" href="https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d" target="_blank" rel="noopener noreferrer"><div class="title">Claude share — research 1</div><div class="kind">Cloud keyword / research conversation</div><span class="cloud-card-cta">Open in new tab</span></a>
+        <a class="card cloud-card" href="https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480" target="_blank" rel="noopener noreferrer"><div class="title">Claude share — research 2</div><div class="kind">Cloud keyword / research conversation</div><span class="cloud-card-cta">Open in new tab</span></a>
+        <a class="card cloud-card" href="https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7" target="_blank" rel="noopener noreferrer"><div class="title">Claude share — research 3</div><div class="kind">Cloud keyword / research conversation</div><span class="cloud-card-cta">Open in new tab</span></a>
+      </div>
+  </section>
 </div>
 </body>
 </html>

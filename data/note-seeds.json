@@ -27,11 +27,6 @@
         "ref": "seed-row17-global-comp"
       },
       {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row17-cloud"
-      },
-      {
         "id": "manual",
         "label": "My manual search",
         "ref": null
@@ -63,12 +58,6 @@
         "type": "competitor",
         "title": "Global reference — definition articles",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/yachts-vs-boats-whats-the-difference/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a></li><li><a href=\"https://www.boatsetter.com/boating-resources/yacht-vs-boat\" target=\"_blank\" rel=\"noopener\">Boatsetter</a></li><li><a href=\"https://www.yachtbuyer.com/en/advice/whats-the-difference-between-a-yacht-and-boat\" target=\"_blank\" rel=\"noopener\">YachtBuyer</a></li><li><a href=\"https://www.boats.com/on-the-water/when-is-a-boat-also-a-yacht/\" target=\"_blank\" rel=\"noopener\">boats.com</a></li><li><a href=\"https://1yacht.org/guides/yacht-vs-boat/\" target=\"_blank\" rel=\"noopener\">1Yacht.org</a> — regulatory detail</li></ul>"
-      },
-      {
-        "id": "seed-row17-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — link list for quick access during review.</p><p><em>Curated cloud research links can be pre-filled from <code>data/cloud-research.json</code> (global + per document). Paste additional links in the editor below.</em></p>"
       }
     ]
   },
@@ -98,11 +87,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row18-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row18-cloud"
       },
       {
         "id": "manual",
@@ -136,12 +120,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://krmyacht.com/blog/yacht-vs-boat-vs-ship/\" target=\"_blank\" rel=\"noopener\">KRM Yacht</a> — Purpose vs size (2025)</li><li><a href=\"https://sailstarter.com/blog/sailboat-vs-yacht-vs-ship/\" target=\"_blank\" rel=\"noopener\">SailStarter</a> — No universal size threshold</li></ul>"
-      },
-      {
-        "id": "seed-row18-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -171,11 +149,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row19-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row19-cloud"
       },
       {
         "id": "manual",
@@ -209,12 +182,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.boatsetter.com/boating-resources/yacht-vs-boat\" target=\"_blank\" rel=\"noopener\">Boatsetter</a> — Yacht vs boat baseline</li></ul>"
-      },
-      {
-        "id": "seed-row19-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -244,11 +211,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row20-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row20-cloud"
       },
       {
         "id": "manual",
@@ -282,12 +244,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachting-pages.com/articles/what-are-keywords-and-why-are-they-important.html\" target=\"_blank\" rel=\"noopener\">Yachting Pages</a> — Marine SEO / keywords</li><li><a href=\"https://www.johnbelesis.com/post/seo-for-yachts\" target=\"_blank\" rel=\"noopener\">John Belesis</a> — Broker keyword types</li><li><a href=\"https://agent.charterindex.com/charter-broker-mls-service/\" target=\"_blank\" rel=\"noopener\">Charter Index MLS</a> — Broker tooling</li></ul>"
-      },
-      {
-        "id": "seed-row20-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -317,11 +273,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row21-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row21-cloud"
       },
       {
         "id": "manual",
@@ -355,12 +306,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row21-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -390,11 +335,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row22-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row22-cloud"
       },
       {
         "id": "manual",
@@ -428,12 +368,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.boatinternational.com/\" target=\"_blank\" rel=\"noopener\">Boat International</a> — Explorer yacht coverage</li></ul>"
-      },
-      {
-        "id": "seed-row22-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -463,11 +397,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row23-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row23-cloud"
       },
       {
         "id": "manual",
@@ -501,12 +430,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row23-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -536,11 +459,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row25-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row25-cloud"
       },
       {
         "id": "manual",
@@ -574,12 +492,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Glossary-style articles</li></ul>"
-      },
-      {
-        "id": "seed-row25-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -609,11 +521,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row26-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row26-cloud"
       },
       {
         "id": "manual",
@@ -647,12 +554,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row26-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -682,11 +583,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row31-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row31-cloud"
       },
       {
         "id": "manual",
@@ -720,12 +616,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row31-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -755,11 +645,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row32-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row32-cloud"
       },
       {
         "id": "manual",
@@ -793,12 +678,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row32-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -828,11 +707,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row33-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row33-cloud"
       },
       {
         "id": "manual",
@@ -866,12 +740,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row33-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -901,11 +769,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row34-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row34-cloud"
       },
       {
         "id": "manual",
@@ -939,12 +802,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row34-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -974,11 +831,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row35-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row35-cloud"
       },
       {
         "id": "manual",
@@ -1012,12 +864,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row35-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1047,11 +893,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row37-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row37-cloud"
       },
       {
         "id": "manual",
@@ -1085,12 +926,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row37-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1120,11 +955,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row38-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row38-cloud"
       },
       {
         "id": "manual",
@@ -1158,12 +988,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row38-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1193,11 +1017,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row39-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row39-cloud"
       },
       {
         "id": "manual",
@@ -1231,12 +1050,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row39-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1266,11 +1079,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row40-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row40-cloud"
       },
       {
         "id": "manual",
@@ -1304,12 +1112,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row40-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1339,11 +1141,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row41-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row41-cloud"
       },
       {
         "id": "manual",
@@ -1377,12 +1174,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row41-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1412,11 +1203,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row42-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row42-cloud"
       },
       {
         "id": "manual",
@@ -1450,12 +1236,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row42-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1485,11 +1265,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row43-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row43-cloud"
       },
       {
         "id": "manual",
@@ -1523,12 +1298,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row43-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1558,11 +1327,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row45-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row45-cloud"
       },
       {
         "id": "manual",
@@ -1596,12 +1360,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row45-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1631,11 +1389,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row46-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row46-cloud"
       },
       {
         "id": "manual",
@@ -1669,12 +1422,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row46-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1704,11 +1451,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row47-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row47-cloud"
       },
       {
         "id": "manual",
@@ -1742,12 +1484,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row47-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1777,11 +1513,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row48-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row48-cloud"
       },
       {
         "id": "manual",
@@ -1815,12 +1546,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row48-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1850,11 +1575,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row49-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row49-cloud"
       },
       {
         "id": "manual",
@@ -1888,12 +1608,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.dcaa.gov.ae/\" target=\"_blank\" rel=\"noopener\">DCAA</a> — Verify current aviation/marine adjacent regs</li></ul>"
-      },
-      {
-        "id": "seed-row49-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1923,11 +1637,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row50-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row50-cloud"
       },
       {
         "id": "manual",
@@ -1961,12 +1670,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row50-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -1996,11 +1699,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row51-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row51-cloud"
       },
       {
         "id": "manual",
@@ -2034,12 +1732,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row51-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2069,11 +1761,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row4-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row4-cloud"
       },
       {
         "id": "manual",
@@ -2107,12 +1794,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row4-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2142,11 +1823,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row8-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row8-cloud"
       },
       {
         "id": "manual",
@@ -2180,12 +1856,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row8-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2215,11 +1885,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row11-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row11-cloud"
       },
       {
         "id": "manual",
@@ -2253,12 +1918,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row11-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2288,11 +1947,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row12-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row12-cloud"
       },
       {
         "id": "manual",
@@ -2326,12 +1980,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row12-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2361,11 +2009,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row13-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row13-cloud"
       },
       {
         "id": "manual",
@@ -2399,12 +2042,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row13-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   },
@@ -2434,11 +2071,6 @@
         "id": "global-comp",
         "label": "Global competitors",
         "ref": "seed-row15-global-comp"
-      },
-      {
-        "id": "cloud",
-        "label": "Cloud important research",
-        "ref": "seed-row15-cloud"
       },
       {
         "id": "manual",
@@ -2472,12 +2104,6 @@
         "type": "competitor",
         "title": "Global competitors",
         "body": "<ul><li><a href=\"https://www.yachtworld.com/research/\" target=\"_blank\" rel=\"noopener\">YachtWorld Research</a> — Definition &amp; market articles</li><li><a href=\"https://www.boats.com/\" target=\"_blank\" rel=\"noopener\">boats.com</a> — Boating editorial</li><li><a href=\"https://www.yachtingmagazine.com/\" target=\"_blank\" rel=\"noopener\">Yachting Magazine</a> — Lifestyle / how-to</li></ul>"
-      },
-      {
-        "id": "seed-row15-cloud",
-        "type": "sources",
-        "title": "Cloud important research",
-        "body": "<h2>Cloud important research</h2><p>Pre-loaded cloud links for this document (from <code>data/cloud-research.json</code>).</p><ul><li><a href=\"https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d\" target=\"_blank\" rel=\"noopener\">Claude share — research 1</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480\" target=\"_blank\" rel=\"noopener\">Claude share — research 2</a> — Cloud keyword / research conversation</li><li><a href=\"https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7\" target=\"_blank\" rel=\"noopener\">Claude share — research 3</a> — Cloud keyword / research conversation</li></ul>"
       }
     ]
   }

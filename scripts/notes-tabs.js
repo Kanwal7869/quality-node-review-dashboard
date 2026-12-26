@@ -7,7 +7,6 @@
     { id: 'global-kw', label: 'Global keywords', ref: null },
     { id: 'uae-comp', label: 'UAE competitors', ref: null },
     { id: 'global-comp', label: 'Global competitors', ref: null },
-    { id: 'cloud', label: 'Cloud important research', ref: null },
     { id: 'manual', label: 'My manual search', ref: null }
   ];
   function qnLoad() { try { return JSON.parse(localStorage.getItem(QN_NOTES)) || {}; } catch (e) { return {}; } }
@@ -211,20 +210,12 @@
       panel.setAttribute('role', 'tabpanel');
       var refHtml = tabReferenceHtml(qid, t.id);
       var refBlock = refHtml ? '<div class="qn-builtin-research qn-tab-reference">' + refHtml + '</div>' : '';
-      var isCloud = t.id === 'cloud';
-      var hint = isCloud
-        ? 'Curated cloud research links (Drive, Sheets, shared docs). Pre-filled links above when provided; add yours below.'
-        : 'Add competitors, keywords, or notes you find manually (Google, Ahrefs, etc.) in the editor below.';
-      var manualLabel = isCloud ? 'Your cloud research links' : 'Your manual search';
-      var placeholder = isCloud
-        ? 'Paste cloud links — Google Drive, Sheets, Docs, Notion…'
-        : 'Paste links, queries, screenshots notes…';
       panel.innerHTML =
-        '<p class="qn-panel-hint">' + hint + '</p>' +
+        '<p class="qn-panel-hint">Add competitors, keywords, or notes you find manually (Google, Ahrefs, etc.) in the editor below.</p>' +
         refBlock +
-        '<div class="field-label">' + manualLabel + '</div>' +
+        '<div class="field-label">Your manual search</div>' +
         '<div class="rte-wrap"><div class="rte-toolbar"></div>' +
-        '<div class="qn-tab-manual rte-body" contenteditable="true" data-tab-id="' + t.id + '" data-placeholder="' + placeholder + '"></div></div>';
+        '<div class="qn-tab-manual rte-body" contenteditable="true" data-tab-id="' + t.id + '" data-placeholder="Paste links, queries, screenshots notes…"></div></div>';
       panels.appendChild(panel);
       var manualEl = panel.querySelector('.qn-tab-manual');
       setRteHtml(manualEl, (tabData[t.id] || {}).manual || '');

@@ -63,6 +63,9 @@ notes_css = """
   .field-label-sub { font-size: 12px; color: #777; margin: 4px 0 6px; font-weight: 500; line-height: 1.45; }
   .btn-secondary { border: 1px solid #e3ddd6; background: #fff; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
   .btn-row { display: flex; gap: 8px; margin-top: 16px; position: sticky; bottom: 0; background: #fff; padding-top: 8px; border-top: 1px solid #ece6df; }
+  #cloud-research { max-width: 920px; }
+  #cloud-research .qn-builtin-research { max-height: none; }
+  body.cloud-panel-active #add-doc { display: none; }
 """
 
 script_start = mala.index("<script>")
@@ -106,6 +109,33 @@ tab_config_js = json.dumps(
 
 builtin_tpl_html = builtin_templates(note_seeds)
 
+CLOUD_FILE = ROOT / "data" / "cloud-research.json"
+
+
+def cloud_global_links_html() -> str:
+    if not CLOUD_FILE.is_file():
+        return "<p><em>No cloud links configured yet.</em></p>"
+    catalog = json.loads(CLOUD_FILE.read_text(encoding="utf-8"))
+    items = catalog.get("global") or []
+    if not items:
+        return "<p><em>Add links in <code>data/cloud-research.json</code> → <code>global</code>.</em></p>"
+    out = "<ul>"
+    for it in items:
+        url, label, note = it[0], it[1], it[2] if len(it) > 2 else ""
+        out += (
+            f'<li><a href="{html.escape(url)}" target="_blank" rel="noopener">'
+            f"{html.escape(label)}</a>"
+        )
+        if note:
+            out += f" — {html.escape(note)}"
+        out += "</li>"
+    out += "</ul>"
+    return out
+
+
+cloud_links_block = cloud_global_links_html()
+_cloud_js = (ROOT / "scripts" / "cloud-sidebar.js").read_text(encoding="utf-8")
+
 def card(doc, section):
     url = doc["url"].split("?")[0]
     qid = f"{section['id']}-row-{doc['row']}"
@@ -131,7 +161,7 @@ notes_modal = """
       <select id="notes-status"><option value="pending">Pending review</option><option value="in-progress">In progress</option><option value="research-done">Research done</option><option value="ready-staging">Ready for staging</option></select>
     </label>
     <div class="field-label">Research</div>
-    <p class="field-label-sub">Use the tabs below. Each tab shows <strong>pre-filled research</strong> on top and an editor underneath — including <strong>Cloud important research</strong> for shared cloud links you provide.</p>
+    <p class="field-label-sub">Use the tabs below. Each tab shows <strong>pre-filled research</strong> on top and an editor for <strong>your manual search</strong> underneath. Shared cloud links live in the sidebar → <strong>Cloud important research</strong>.</p>
     <div class="qn-research-tabs" id="notes-research-tabs" role="tablist"></div>
     <div id="notes-research-panels"></div>
     <div class="btn-row">
@@ -146,7 +176,7 @@ notes_js = _notes_js_tpl.replace("__NOTE_SEEDS__", note_seeds_js).replace(
     "__TAB_CONFIG__", tab_config_js
 )
 
-hub_script = hub_script.replace("})();", notes_js + "\n})();")
+hub_script = hub_script.replace("})();", notes_js + "\n" + _cloud_js + "\n})();")
 
 html_out = f"""<!DOCTYPE html>
 <html lang="en">
@@ -154,7 +184,7 @@ html_out = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="qn-build" content="cloud-research-tab-v1">
+<meta name="qn-build" content="cloud-sidebar-panel-v1">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}
@@ -166,6 +196,7 @@ html_out = f"""<!DOCTYPE html>
   <h1>Quality Node</h1>
   <button class="tab active" data-panel="review">Review queue</button>
   <button class="tab" data-panel="extras">Sheets &amp; links</button>
+  <button class="tab" data-panel="cloud-research">Cloud important research</button>
 </aside>
 <main>
   <div class="panel show" id="review">
@@ -194,6 +225,20 @@ html_out = f"""<!DOCTYPE html>
     <section class="group"><h3>Sheets</h3><div class="grid"></div></section>
     <section class="group"><h3>Pages</h3><div class="grid"></div></section>
     <section class="group"><h3>Docs</h3><div class="grid"></div></section>
+  </div>
+  <div class="panel" id="cloud-research">
+    <h2>Cloud important research</h2>
+    <p class="note">Separate from per-doc notes — shared Claude, Drive, Sheets, or other cloud research links for the whole project.</p>
+    <div class="qn-builtin-research">
+      <p class="qn-builtin-label">Curated links</p>
+      {cloud_links_block}
+    </div>
+    <div class="field-label" style="margin-top: 16px;">Your links &amp; notes</div>
+    <p class="field-label-sub">Paste more cloud links or notes here (saved in your browser). Repo links above come from <code>data/cloud-research.json</code>.</p>
+    <div class="rte-wrap" id="wrap-cloud-notes">
+      <div class="rte-toolbar" data-for="cloud-notes-editor"></div>
+      <div id="cloud-notes-editor" class="rte-body" contenteditable="true" data-placeholder="Paste cloud research links, summaries…"></div>
+    </div>
   </div>
 </main>
 <button type="button" id="add-doc" aria-label="Add a document">+</button>

@@ -151,6 +151,12 @@
   }
   initCloudSidebar();
   initCloudAddModal();
+  var cloudAddInline = document.getElementById('cloud-add-inline');
+  if (cloudAddInline) {
+    cloudAddInline.addEventListener('click', function () {
+      if (typeof window.qnOpenCloudAddModal === 'function') window.qnOpenCloudAddModal();
+    });
+  }
   document.querySelectorAll('aside .tab').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var isCloud = btn.getAttribute('data-panel') === 'cloud-research';

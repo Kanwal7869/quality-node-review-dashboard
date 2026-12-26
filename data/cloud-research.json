@@ -1,25 +1,25 @@
 {
-  "comment": "Curated links for sidebar → Cloud important research (not per-document). Optional 'docs' reserved for future use.",
+  "comment": "Curated Claude links for sidebar → Claude important research. Tuple: [url, card title, short subtitle].",
   "global": [
     [
       "https://claude.ai/share/08dbea3a-47bd-49b7-9936-66fd13bcaf8d",
-      "Claude share — research 1",
-      "Cloud keyword / research conversation"
+      "Yacht rental Dubai — keyword & SERP research",
+      "Claude share · UAE + global queries for Quality Node"
     ],
     [
       "https://claude.ai/share/6de8df38-1b3e-4465-a473-ea511571f480",
-      "Claude share — research 2",
-      "Cloud keyword / research conversation"
+      "Birthday yacht charter Dubai — methodology check",
+      "Claude share · Mala page vs project rules (Mammouth reviews)"
     ],
     [
       "https://claude.ai/share/5e41892d-c8c5-413d-89e1-4783ff2e40a7",
-      "Claude share — research 3",
-      "Cloud keyword / research conversation"
+      "Mala Yachts live page — framework verification",
+      "Claude share · methodology Q&A from attached briefs"
     ],
     [
       "https://claude.ai/artifact/T3VfMqrjMHcTdczitjwHEk",
-      "Claude artifact — important research",
-      "Claude artifact / published research"
+      "Quality Node — published research artifact",
+      "Claude artifact · pinned reference output"
     ]
   ],
   "docs": {}

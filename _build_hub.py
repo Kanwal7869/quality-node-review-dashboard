@@ -20,12 +20,15 @@ mala = MALA.read_text(encoding="utf-8")
 style_start = mala.index("<style>") + len("<style>")
 style_end = mala.index("</style>")
 base_css = mala[style_start:style_end]
+_mala_css_end = "  @media (max-width: 720px) { body { flex-direction: column; } aside { width: auto; } }"
+if _mala_css_end in base_css:
+    base_css = base_css[: base_css.index(_mala_css_end) + len(_mala_css_end)]
 
 notes_css = """
   .qn-aside-hint { font-size: 11px; line-height: 1.4; opacity: .88; margin: -6px 0 14px; color: #f6efe9; }
   .qn-aside-hint strong { color: #fff; }
-  aside button.tab.tab-cloud { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.4); font-weight: 600; }
-  aside button.tab.tab-cloud.active { background: rgba(255,255,255,.22); }
+  aside button.tab.tab-claude { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.4); font-weight: 600; }
+  aside button.tab.tab-claude.active { background: rgba(255,255,255,.22); }
   .qn-cloud-banner { display: block; margin: 0 0 20px; padding: 14px 18px; background: #4a1c24; color: #fff; text-decoration: none; border-radius: 10px; font-weight: 600; font-size: 15px; line-height: 1.4; }
   .qn-cloud-banner:hover { background: #6b2a36; color: #fff; }
   .qn-build-tag { font-size: 10px; opacity: .55; margin: 16px 0 0; }
@@ -177,7 +180,7 @@ notes_modal = """
       <select id="notes-status"><option value="pending">Pending review</option><option value="in-progress">In progress</option><option value="research-done">Research done</option><option value="ready-staging">Ready for staging</option></select>
     </label>
     <div class="field-label">Research</div>
-    <p class="field-label-sub">Use the tabs below. Each tab shows <strong>pre-filled research</strong> on top and an editor for <strong>your manual search</strong> underneath. Shared cloud links live in the sidebar → <strong>Cloud important research</strong>.</p>
+    <p class="field-label-sub">Use the tabs below. Each tab shows <strong>pre-filled research</strong> on top and an editor for <strong>your manual search</strong> underneath. Shared Claude links live in the sidebar → <strong>Claude important research</strong>.</p>
     <div class="qn-research-tabs" id="notes-research-tabs" role="tablist"></div>
     <div id="notes-research-panels"></div>
     <div class="btn-row">
@@ -231,7 +234,14 @@ hub_script = hub_script.replace(
     openModal();
   });""",
 )
-hub_script = hub_script.replace("})();", notes_js + "\n" + _cloud_js + "\n})();")
+if "var QN_NOTE_SEEDS" in hub_script:
+    hub_script = hub_script[: hub_script.index("\n  var QN_NOTE_SEEDS")].rstrip()
+if "var QN_CLOUD_NOTES" in hub_script:
+    hub_script = hub_script[: hub_script.index("\n  var QN_CLOUD_NOTES")].rstrip()
+if not hub_script.rstrip().endswith("})();"):
+    hub_script = hub_script.rstrip() + "\n})();"
+inject_pos = hub_script.rfind("})();")
+hub_script = hub_script[:inject_pos] + notes_js + "\n" + _cloud_js + "\n" + hub_script[inject_pos:]
 
 html_out = f"""<!DOCTYPE html>
 <html lang="en">
@@ -241,7 +251,7 @@ html_out = f"""<!DOCTYPE html>
 <meta name="robots" content="noindex, nofollow">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
-<meta name="qn-build" content="cloud-sidebar-panel-v5">
+<meta name="qn-build" content="claude-sidebar-v6">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}
@@ -251,13 +261,13 @@ html_out = f"""<!DOCTYPE html>
 <body>
 <aside>
   <h1>Quality Node</h1>
-  <button class="tab tab-cloud" data-panel="cloud-research">Cloud important research</button>
+  <button class="tab tab-claude" data-panel="cloud-research">Claude important research</button>
   <button class="tab active" data-panel="review">Review queue</button>
   <button class="tab" data-panel="extras">Sheets &amp; links</button>
-  <p class="qn-build-tag">Build: cloud-v5</p>
+  <p class="qn-build-tag">Build: claude-v6</p>
 </aside>
 <main>
-  <a class="qn-cloud-banner" href="cloud-research.html">Cloud important research — open your 3 Claude share links</a>
+  <a class="qn-cloud-banner" href="claude-research.html">Claude important research — curated shares &amp; artifacts</a>
   <div class="panel show" id="review">
     <h2>Manual review queue</h2>
     <p class="note">34 Google Docs not on staging — your manual review &amp; competitor research. Use <strong>+</strong> to add more docs or sheets.</p>
@@ -286,22 +296,23 @@ html_out = f"""<!DOCTYPE html>
     <section class="group"><h3>Docs</h3><div class="grid"></div></section>
   </div>
   <div class="panel" id="cloud-research">
-    <h2>Cloud important research</h2>
-    <p class="note">Separate from per-doc notes — shared Claude, Drive, Sheets, or other cloud research links for the whole project.</p>
+    <h2>Claude important research</h2>
+    <p class="note">Separate from per-doc notes — shared <strong>Claude</strong> conversations and artifacts for the whole project.</p>
     <section class="group">
       <h3>Curated links</h3>
       {cloud_links_block}
     </section>
     <section class="group">
       <h3>Your added links</h3>
-      <p class="note" style="margin: -4px 0 12px;">Use the <strong>+</strong> button to add Claude share or artifact links (saved in your browser).</p>
+      <p class="note" style="margin: -4px 0 12px;">Use <strong>+ Add Claude link</strong> or the <strong>+</strong> button (bottom-right) — saved in your browser.</p>
+      <button type="button" class="btn-secondary" id="cloud-add-inline" style="margin-bottom: 12px;">+ Add Claude link</button>
       <div class="grid cloud-links-grid" id="cloud-user-grid"></div>
     </section>
     <div class="field-label" style="margin-top: 16px;">Your links &amp; notes</div>
     <p class="field-label-sub">Paste more cloud links or notes here (saved in your browser). Repo links above come from <code>data/cloud-research.json</code>.</p>
     <div class="rte-wrap" id="wrap-cloud-notes">
       <div class="rte-toolbar" data-for="cloud-notes-editor"></div>
-      <div id="cloud-notes-editor" class="rte-body" contenteditable="true" data-placeholder="Paste cloud research links, summaries…"></div>
+      <div id="cloud-notes-editor" class="rte-body" contenteditable="true" data-placeholder="Paste Claude notes, summaries…"></div>
     </div>
   </div>
 </main>
@@ -317,7 +328,7 @@ html_out = f"""<!DOCTYPE html>
     <input id="cloud-add-url" type="url" placeholder="https://claude.ai/share/… or artifact/…">
     <input id="cloud-add-title-input" type="text" placeholder="Title on the card">
     <input id="cloud-add-note" type="text" placeholder="Short description (optional)">
-    <button type="button" id="cloud-add-confirm">Add to cloud research</button>
+    <button type="button" id="cloud-add-confirm">Add Claude link</button>
     <p id="cloud-add-error"></p>
   </div>
 </div>
@@ -366,7 +377,7 @@ cloud_standalone = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<title>Cloud important research — Quality Node</title>
+<title>Claude important research — Quality Node</title>
 <style>
   body {{ margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background: #f5f3ef; color: #222; padding: 24px; line-height: 1.5; }}
   .wrap {{ max-width: 1100px; margin: 0 auto; }}
@@ -388,7 +399,7 @@ cloud_standalone = f"""<!DOCTYPE html>
 <body>
 <div class="wrap">
   <a class="back" href="index.html#cloud-research">← Back to dashboard</a>
-  <h1>Cloud important research</h1>
+  <h1>Claude important research</h1>
   <p class="note">Shared Claude conversations for the whole project (not inside each doc&rsquo;s notes). Click a card to open.</p>
   <section class="group">
     <h3>Curated links</h3>
@@ -398,6 +409,14 @@ cloud_standalone = f"""<!DOCTYPE html>
 </body>
 </html>
 """
-(ROOT / "cloud-research.html").write_text(cloud_standalone, encoding="utf-8")
+(ROOT / "claude-research.html").write_text(cloud_standalone, encoding="utf-8")
+(ROOT / "cloud-research.html").write_text(
+    """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="0;url=claude-research.html">
+<title>Redirecting…</title></head>
+<body><p>Moved to <a href="claude-research.html">Claude important research</a>.</p></body></html>""",
+    encoding="utf-8",
+)
 
-print("Wrote index.html, cloud-research.html,", len(awaiting) + len(earlier), "docs")
+print("Wrote index.html, claude-research.html,", len(awaiting) + len(earlier), "docs")

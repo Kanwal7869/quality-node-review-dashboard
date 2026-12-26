@@ -22,6 +22,9 @@ style_end = mala.index("</style>")
 base_css = mala[style_start:style_end]
 
 notes_css = """
+  .qn-aside-hint { font-size: 11px; line-height: 1.4; opacity: .88; margin: -6px 0 14px; color: #f6efe9; }
+  .qn-aside-hint strong { color: #fff; }
+  aside button.tab[data-panel="cloud-research"] { border: 1px solid rgba(255,255,255,.35); margin-top: 4px; }
   .card .notes-btn { align-self: flex-start; border: 1px solid #e3ddd6; background: #faf8f6; color: #4a1c24; padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; }
   .card .notes-btn:hover { background: #4a1c24; color: #fff; }
   .card.has-notes .notes-btn { border-color: #4a1c24; font-weight: 600; }
@@ -184,7 +187,7 @@ html_out = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="qn-build" content="cloud-sidebar-panel-v1">
+<meta name="qn-build" content="cloud-sidebar-panel-v2">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}
@@ -194,6 +197,7 @@ html_out = f"""<!DOCTYPE html>
 <body>
 <aside>
   <h1>Quality Node</h1>
+  <p class="qn-aside-hint">Sidebar: open <strong>Cloud important research</strong> (3rd item) for shared Claude links.</p>
   <button class="tab active" data-panel="review">Review queue</button>
   <button class="tab" data-panel="extras">Sheets &amp; links</button>
   <button class="tab" data-panel="cloud-research">Cloud important research</button>

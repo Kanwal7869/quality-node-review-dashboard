@@ -10,6 +10,8 @@ GEN_SEEDS = ROOT / "scripts" / "generate_note_seeds.py"
 if GEN_SEEDS.is_file():
     subprocess.run([sys.executable, str(GEN_SEEDS)], check=True, cwd=ROOT)
 MALA = Path.home() / "mala-dash-0a49861941c7/index.html"
+if not MALA.is_file():
+    MALA = ROOT / "index.html"
 DOCS = ROOT / "data/documents.json"
 SEEDS = ROOT / "data/note-seeds.json"
 
@@ -129,7 +131,7 @@ notes_modal = """
       <select id="notes-status"><option value="pending">Pending review</option><option value="in-progress">In progress</option><option value="research-done">Research done</option><option value="ready-staging">Ready for staging</option></select>
     </label>
     <div class="field-label">Research</div>
-    <p class="field-label-sub">Use the tabs below. Each tab shows <strong>pre-filled research</strong> on top and an editor for <strong>your manual Google / competitor search</strong> underneath.</p>
+    <p class="field-label-sub">Use the tabs below. Each tab shows <strong>pre-filled research</strong> on top and an editor underneath — including <strong>Cloud important research</strong> for shared cloud links you provide.</p>
     <div class="qn-research-tabs" id="notes-research-tabs" role="tablist"></div>
     <div id="notes-research-panels"></div>
     <div class="btn-row">
@@ -152,7 +154,7 @@ html_out = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="qn-build" content="all-docs-seeds-v1">
+<meta name="qn-build" content="cloud-research-tab-v1">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}

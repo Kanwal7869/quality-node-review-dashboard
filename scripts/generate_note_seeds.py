@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "data" / "documents.json"
 OUT = ROOT / "data" / "note-seeds.json"
+CLOUD = ROOT / "data" / "cloud-research.json"
 
 STANDARD_TABS = [
     {"id": "overview", "label": "Overview", "ref": "personal"},
@@ -13,8 +14,15 @@ STANDARD_TABS = [
     {"id": "global-kw", "label": "Global keywords", "ref": None},
     {"id": "uae-comp", "label": "UAE competitors", "ref": None},
     {"id": "global-comp", "label": "Global competitors", "ref": None},
+    {"id": "cloud", "label": "Cloud important research", "ref": None},
     {"id": "manual", "label": "My manual search", "ref": None},
 ]
+
+CLOUD_EMPTY = (
+    "<p><em>Curated cloud research links can be pre-filled from "
+    "<code>data/cloud-research.json</code> (global + per document). "
+    "Paste additional links in the editor below.</em></p>"
+)
 
 UAE_BENCHMARK = """
 <h3>UAE market context (sourced volumes)</h3>
@@ -66,15 +74,67 @@ def make_tabs(row: int):
             tc["ref"] = f"seed-row{row}-uae-comp"
         elif tc["id"] == "global-comp":
             tc["ref"] = f"seed-row{row}-global-comp"
+        elif tc["id"] == "cloud":
+            tc["ref"] = f"seed-row{row}-cloud"
         tabs.append(tc)
     return tabs
+
+
+def load_cloud_catalog():
+    if not CLOUD.is_file():
+        return {"global": [], "docs": {}}
+    return json.loads(CLOUD.read_text(encoding="utf-8"))
+
+
+def cloud_links_for(qid: str, catalog: dict) -> list:
+    doc_links = (catalog.get("docs") or {}).get(qid, [])
+    global_links = catalog.get("global") or []
+    merged = []
+    seen = set()
+    for batch in (global_links, doc_links):
+        for it in batch:
+            url = it[0] if isinstance(it, (list, tuple)) else it.get("url", "")
+            if url and url not in seen:
+                seen.add(url)
+                if isinstance(it, (list, tuple)):
+                    merged.append(it)
+                else:
+                    merged.append([it.get("url", ""), it.get("label", url), it.get("note", "")])
+    return merged
+
+
+def cloud_body(qid: str, catalog: dict) -> str:
+    items = cloud_links_for(qid, catalog)
+    if not items:
+        return (
+            "<h2>Cloud important research</h2>"
+            "<p>Shared research you store in the cloud (Sheets, Drive, Notion, etc.) — "
+            "link list for quick access during review.</p>"
+            + CLOUD_EMPTY
+        )
+    return (
+        "<h2>Cloud important research</h2>"
+        "<p>Pre-loaded cloud links for this document (from "
+        "<code>data/cloud-research.json</code>).</p>"
+        + links(items)
+    )
 
 
 def entry(eid, etype, title, body):
     return {"id": eid, "type": etype, "title": title, "body": body}
 
 
-def build_seed(row, intent_para, uae_queries, global_queries, uae_comp, global_comp, extra_uae_html=""):
+def build_seed(
+    row,
+    intent_para,
+    uae_queries,
+    global_queries,
+    uae_comp,
+    global_comp,
+    qid,
+    catalog,
+    extra_uae_html="",
+):
     r = row
     uae_body = (
         f"<h2>UAE / Dubai search queries for this topic</h2>{UAE_BENCHMARK}"
@@ -106,13 +166,42 @@ def build_seed(row, intent_para, uae_queries, global_queries, uae_comp, global_c
                 "Global competitors",
                 links(global_comp),
             ),
+            entry(
+                f"seed-row{r}-cloud",
+                "sources",
+                "Cloud important research",
+                cloud_body(qid, catalog),
+            ),
         ],
     }
 
 
+def ensure_cloud_tab(seed: dict, row: int, qid: str, catalog: dict) -> dict:
+    """Add cloud tab to seeds saved before this tab existed (e.g. Row 17)."""
+    tabs = list(seed.get("tabs") or [])
+    if not any(t.get("id") == "cloud" for t in tabs):
+        manual_idx = next(
+            (i for i, t in enumerate(tabs) if t.get("id") == "manual"), len(tabs)
+        )
+        tabs.insert(
+            manual_idx,
+            {"id": "cloud", "label": "Cloud important research", "ref": f"seed-row{row}-cloud"},
+        )
+        seed["tabs"] = tabs
+    entries = list(seed.get("entries") or [])
+    cid = f"seed-row{row}-cloud"
+    if not any(e.get("id") == cid for e in entries):
+        entries.append(
+            entry(cid, "sources", "Cloud important research", cloud_body(qid, catalog))
+        )
+        seed["entries"] = entries
+    return seed
+
+
 # --- Per-document research (authentic query patterns + real URLs where cited in prior research) ---
 
-def research_for(section: str, row: int, title: str) -> dict:
+def research_for(section: str, row: int, title: str, catalog: dict) -> dict:
+    qid = f"{section}-row-{row}"
     """Return seed dict for one document."""
     t = title
     dubai = "Dubai" in t or "dubai" in t
@@ -682,7 +771,7 @@ def research_for(section: str, row: int, title: str) -> dict:
 
     if row in specs:
         s = specs[row]
-        return build_seed(row, s[0], s[1], s[2], s[3], s[4])
+        return build_seed(row, s[0], s[1], s[2], s[3], s[4], qid, catalog)
 
     # Generic fallback from title
     slug = t.lower()
@@ -690,7 +779,7 @@ def research_for(section: str, row: int, title: str) -> dict:
     if dubai:
         uae_q.insert(0, f"yacht rental dubai {slug[:40]}")
     global_q = [slug, f"what is {slug[:50]}"]
-    return build_seed(row, intent, uae_q, global_q, uae_comp_dubai, global_yacht)
+    return build_seed(row, intent, uae_q, global_q, uae_comp_dubai, global_yacht, qid, catalog)
 
 
 def main():
@@ -699,6 +788,7 @@ def main():
     if OUT.is_file():
         existing = json.loads(OUT.read_text(encoding="utf-8"))
 
+    catalog = load_cloud_catalog()
     seeds = {}
     for sec in data["sections"]:
         sid = sec["id"]
@@ -706,9 +796,10 @@ def main():
             row = doc["row"]
             qid = f"{sid}-row-{row}"
             if qid == "awaiting-review-row-17" and qid in existing:
-                seeds[qid] = existing[qid]
+                seeds[qid] = ensure_cloud_tab(existing[qid], row, qid, catalog)
                 continue
-            seeds[qid] = research_for(sid, row, doc["title"])
+            seeds[qid] = research_for(sid, row, doc["title"], catalog)
+            seeds[qid] = ensure_cloud_tab(seeds[qid], row, qid, catalog)
 
     OUT.write_text(json.dumps(seeds, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote {len(seeds)} doc seeds to {OUT}")

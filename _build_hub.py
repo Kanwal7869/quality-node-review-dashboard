@@ -1,6 +1,7 @@
 """Generate index.html — same UX as mala-dash, Quality Node content only."""
 import html
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -27,8 +28,12 @@ if _mala_css_end in base_css:
 notes_css = """
   .qn-aside-hint { font-size: 11px; line-height: 1.4; opacity: .88; margin: -6px 0 14px; color: #f6efe9; }
   .qn-aside-hint strong { color: #fff; }
-  aside button.tab.tab-claude { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.4); font-weight: 600; }
-  aside button.tab.tab-claude.active { background: rgba(255,255,255,.22); }
+  aside a.tab { text-decoration: none; box-sizing: border-box; }
+  aside .tab.tab-claude.active { background: rgba(255,255,255,.22); border: 1px solid rgba(255,255,255,.4); font-weight: 600; }
+  aside .tab.tab-claude:not(.active) { border: 1px solid transparent; }
+  main > .panel { display: none; }
+  main > .panel.show { display: block; }
+  main > #review:target, main > #cloud-research:target, main > #extras:target { display: block; }
   .qn-cloud-banner { display: block; margin: 0 0 20px; padding: 14px 18px; background: #4a1c24; color: #fff; text-decoration: none; border-radius: 10px; font-weight: 600; font-size: 15px; line-height: 1.4; }
   .qn-cloud-banner:hover { background: #6b2a36; color: #fff; }
   .qn-build-tag { font-size: 10px; opacity: .55; margin: 16px 0 0; }
@@ -195,8 +200,51 @@ notes_js = _notes_js_tpl.replace("__NOTE_SEEDS__", note_seeds_js).replace(
     "__TAB_CONFIG__", tab_config_js
 )
 
-hub_script = hub_script.replace(
-    """  document.querySelectorAll('aside button.tab').forEach(function (btn) {
+QN_SHOW_PANEL_JS = """
+  function panelFromHash() {
+    var h = (location.hash || '').replace(/^#/, '');
+    if (h === 'cloud' || h === 'cloud-research') return 'cloud-research';
+    if (h === 'extras') return 'extras';
+    return 'review';
+  }
+  function showPanel(id) {
+    if (!id) id = 'review';
+    document.querySelectorAll('aside .tab').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-panel') === id);
+    });
+    document.querySelectorAll('main > .panel').forEach(function (p) { p.classList.remove('show'); });
+    var panel = document.getElementById(id);
+    if (panel) panel.classList.add('show');
+    document.body.classList.toggle('cloud-panel-active', id === 'cloud-research');
+    var banner = document.querySelector('.qn-cloud-banner');
+    if (banner) banner.hidden = id !== 'review';
+  }
+  window.qnShowPanel = showPanel;
+  document.querySelectorAll('aside .tab').forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      var id = btn.getAttribute('data-panel');
+      if (!id) return;
+      if (btn.getAttribute('href')) {
+        e.preventDefault();
+        if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+      }
+      showPanel(id);
+    });
+  });
+  showPanel(panelFromHash());
+  window.addEventListener('hashchange', function () { showPanel(panelFromHash()); });
+"""
+if "function showPanel(id)" in hub_script:
+    hub_script = re.sub(
+        r"  function showPanel\(id\) \{[\s\S]*?"
+        r"window\.addEventListener\('hashchange', function \(\) \{[\s\S]*?\}\);\n",
+        QN_SHOW_PANEL_JS,
+        hub_script,
+        count=1,
+    )
+else:
+    hub_script = hub_script.replace(
+        """  document.querySelectorAll('aside button.tab').forEach(function (btn) {
     btn.addEventListener('click', function () {
       document.querySelectorAll('aside button.tab').forEach(function (b) { b.classList.remove('active'); });
       document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('show'); });
@@ -204,25 +252,8 @@ hub_script = hub_script.replace(
       document.getElementById(btn.getAttribute('data-panel')).classList.add('show');
     });
   });""",
-    """  function showPanel(id) {
-    document.querySelectorAll('aside button.tab').forEach(function (b) { b.classList.remove('active'); });
-    document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('show'); });
-    var btn = document.querySelector('aside button.tab[data-panel="' + id + '"]');
-    var panel = document.getElementById(id);
-    if (btn) btn.classList.add('active');
-    if (panel) panel.classList.add('show');
-    document.body.classList.toggle('cloud-panel-active', id === 'cloud-research');
-  }
-  document.querySelectorAll('aside button.tab').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      showPanel(btn.getAttribute('data-panel'));
-    });
-  });
-  if (location.hash === '#cloud-research' || location.hash === '#cloud') showPanel('cloud-research');
-  window.addEventListener('hashchange', function () {
-    if (location.hash === '#cloud-research' || location.hash === '#cloud') showPanel('cloud-research');
-  });""",
-)
+        QN_SHOW_PANEL_JS,
+    )
 hub_script = hub_script.replace(
     "  document.getElementById('add-doc').addEventListener('click', openModal);",
     """  document.getElementById('add-doc').addEventListener('click', function () {
@@ -234,6 +265,8 @@ hub_script = hub_script.replace(
     openModal();
   });""",
 )
+if hub_script.rstrip().endswith("</script>"):
+    hub_script = hub_script.rstrip()[:- len("</script>")].rstrip()
 if "var QN_NOTE_SEEDS" in hub_script:
     hub_script = hub_script[: hub_script.index("\n  var QN_NOTE_SEEDS")].rstrip()
 if "var QN_CLOUD_NOTES" in hub_script:
@@ -241,7 +274,7 @@ if "var QN_CLOUD_NOTES" in hub_script:
 if not hub_script.rstrip().endswith("})();"):
     hub_script = hub_script.rstrip() + "\n})();"
 inject_pos = hub_script.rfind("})();")
-hub_script = hub_script[:inject_pos] + notes_js + "\n" + _cloud_js + "\n" + hub_script[inject_pos:]
+hub_script = hub_script[:inject_pos] + notes_js + "\n" + _cloud_js + "\n" + hub_script[inject_pos:] + "\n</script>"
 
 html_out = f"""<!DOCTYPE html>
 <html lang="en">
@@ -251,7 +284,7 @@ html_out = f"""<!DOCTYPE html>
 <meta name="robots" content="noindex, nofollow">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
-<meta name="qn-build" content="claude-sidebar-v6">
+<meta name="qn-build" content="claude-sidebar-v7">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}
@@ -261,13 +294,13 @@ html_out = f"""<!DOCTYPE html>
 <body>
 <aside>
   <h1>Quality Node</h1>
-  <button class="tab tab-claude" data-panel="cloud-research">Claude important research</button>
-  <button class="tab active" data-panel="review">Review queue</button>
-  <button class="tab" data-panel="extras">Sheets &amp; links</button>
-  <p class="qn-build-tag">Build: claude-v6</p>
+  <a class="tab tab-claude" href="#cloud-research" data-panel="cloud-research">Claude important research</a>
+  <a class="tab active" href="#review" data-panel="review">Review queue</a>
+  <a class="tab" href="#extras" data-panel="extras">Sheets &amp; links</a>
+  <p class="qn-build-tag">Build: claude-v7</p>
 </aside>
 <main>
-  <a class="qn-cloud-banner" href="claude-research.html">Claude important research — curated shares &amp; artifacts</a>
+  <a class="qn-cloud-banner" href="#cloud-research">Claude important research — open curated shares &amp; artifacts</a>
   <div class="panel show" id="review">
     <h2>Manual review queue</h2>
     <p class="note">34 Google Docs not on staging — your manual review &amp; competitor research. Use <strong>+</strong> to add more docs or sheets.</p>

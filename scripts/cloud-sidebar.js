@@ -157,12 +157,10 @@
       if (typeof window.qnOpenCloudAddModal === 'function') window.qnOpenCloudAddModal();
     });
   }
-  document.querySelectorAll('aside .tab').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var isCloud = btn.getAttribute('data-panel') === 'cloud-research';
-      document.body.classList.toggle('cloud-panel-active', isCloud);
-    });
+  document.querySelector('.qn-cloud-banner') && document.querySelector('.qn-cloud-banner').addEventListener('click', function (e) {
+    if (typeof window.qnShowPanel === 'function') {
+      e.preventDefault();
+      history.pushState(null, '', '#cloud-research');
+      window.qnShowPanel('cloud-research');
+    }
   });
-  if (document.getElementById('cloud-research') && document.getElementById('cloud-research').classList.contains('show')) {
-    document.body.classList.add('cloud-panel-active');
-  }

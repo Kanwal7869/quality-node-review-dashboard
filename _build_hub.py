@@ -28,7 +28,25 @@ if _mala_css_end in base_css:
 notes_css = """
   .qn-aside-hint { font-size: 11px; line-height: 1.4; opacity: .88; margin: -6px 0 14px; color: #f6efe9; }
   .qn-aside-hint strong { color: #fff; }
-  aside a.tab { text-decoration: none; box-sizing: border-box; }
+  aside a.tab {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: #f6efe9;
+    border: 0;
+    padding: 12px 14px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    line-height: 1.35;
+    cursor: pointer;
+    text-decoration: none;
+    box-sizing: border-box;
+  }
+  aside a.tab:visited { color: #f6efe9; }
+  aside a.tab.active, aside a.tab:hover { background: rgba(255,255,255,.14); color: #fff; }
   aside .tab.tab-claude.active { background: rgba(255,255,255,.22); border: 1px solid rgba(255,255,255,.4); font-weight: 600; }
   aside .tab.tab-claude:not(.active) { border: 1px solid transparent; }
   main > .panel { display: none; }
@@ -284,7 +302,7 @@ html_out = f"""<!DOCTYPE html>
 <meta name="robots" content="noindex, nofollow">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
-<meta name="qn-build" content="claude-sidebar-v7">
+<meta name="qn-build" content="claude-sidebar-v8">
 <title>Quality Node — Review Dashboard</title>
 <style>
 {base_css}
@@ -297,7 +315,7 @@ html_out = f"""<!DOCTYPE html>
   <a class="tab tab-claude" href="#cloud-research" data-panel="cloud-research">Claude important research</a>
   <a class="tab active" href="#review" data-panel="review">Review queue</a>
   <a class="tab" href="#extras" data-panel="extras">Sheets &amp; links</a>
-  <p class="qn-build-tag">Build: claude-v7</p>
+  <p class="qn-build-tag">Build: claude-v8</p>
 </aside>
 <main>
   <a class="qn-cloud-banner" href="#cloud-research">Claude important research — open curated shares &amp; artifacts</a>
